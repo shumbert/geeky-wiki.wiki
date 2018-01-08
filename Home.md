@@ -21,6 +21,9 @@ Welcome to the wiki.wiki!!
 - [Xterm](cheatsheets-xterm)
 - [ZFS](cheatsheets-zfs)
 
+# Devops
+- [Vagrant](devops-vagrant)
+
 # Reversing
 - [GDB](reversing-gdb)
 - [Miscellaneous](reversing-miscellaneous)

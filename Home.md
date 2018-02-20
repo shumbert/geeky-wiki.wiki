@@ -28,3 +28,4 @@ Welcome to the wiki.wiki!!
 - [GDB](reversing-gdb)
 - [Miscellaneous](reversing-miscellaneous)
 - [Radare2](reversing-radare2)
+- [Windows analysis machine](reversing-windows-analysis-machine)

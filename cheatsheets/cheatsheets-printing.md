@@ -1,11 +1,15 @@
 # printing
+## Check status of all printers
 ```
-# Check status of all printers
 lpstat -p -d
+```
 
-# Check pending jobs
+## Check pending jobs
+```
 lpstat -o
+```
 
-# Print test page
+## Print test page
+```
 lpr /usr/share/cups/data/testprint
 ```

@@ -1,7 +1,7 @@
 # GPG
-## Creating a key pair
+## Create a key pair
 ```
-simal@spiff:~$ gpg --full-gen-key
+gpg --full-gen-key
 ...
 Please select what kind of key you want:
    (1) RSA and RSA (default)
@@ -28,68 +28,68 @@ Comment: <comment>
 ...
 ```
 
-## Various commands
-### List keys
+## List keys
 ```
-$ gpg -k
-$ gpg --keyid-format long --list-keys
-$ gpg --keyid-format long --list-keys <email>
-```
-
-### Export key
-```
-$ gpg --output pubkey.gpg --armor --export <email>
+gpg -k
+gpg --keyid-format long --list-keys
+gpg --keyid-format long --list-keys <email>
 ```
 
-### Delete keys from keyring
+## Export key
 ```
-$ gpg --delete-secret-and-public-key <keyid>
-```
-
-### Upload keys to keyservers
-```
-$ gpg --send-keys <keyid>
+gpg --output pubkey.gpg --armor --export <email>
 ```
 
-### Download keys from keyservers
+## Delete keys from keyring
 ```
-$ gpg --recv-keys <keyid>
-```
-
-### Search keys on keyservers
-```
-$ gpg --search-keys <name or email>
+gpg --delete-secret-and-public-key <keyid>
 ```
 
-### Import key
+## Upload keys to keyservers
 ```
-$ gpg --import key.asc
-```
-
-### Print key fingerprint
-```
-$ gpg fingerprint <keyid>
+gpg --send-keys <keyid>
 ```
 
-### Sign key
+## Download keys from keyservers
 ```
-$ gpg --sign-key <keyid>
-```
-
-### List signatures
-```
-$ gpg --list-sigs <keyid>
+gpg --recv-keys <keyid>
 ```
 
-### Export keys and trustdb for backup purposes
+## Search keys on keyservers
+```
+gpg --search-keys <name or email>
+```
+
+## Import key
+```
+gpg --import key.asc
+```
+
+## Print key fingerprint
+```
+gpg fingerprint <keyid>
+```
+
+## Sign key
+```
+gpg --sign-key <keyid>
+```
+
+## List signatures
+```
+gpg --list-sigs <keyid>
+```
+
+## Export keys and trustdb for backup purposes
 ```
 $ gpg -a --export <keyid> > public-gpg.key
 $ gpg -a --export-secret-keys <keyid> > secret-gpg.key
 $ gpg --export-ownertrust > ownertrust-gpg.txt
 ```
-#### Change expiration date of a key
+
+## Change expiration date of a key
 ```
-simal@hakan:~$ gpg --edit-key <keyid>
+gpg --edit-key <keyid>
 gpg> expire
 Changing expiration time for the primary key.
 Please specify how long the key should be valid.
@@ -101,6 +101,5 @@ Please specify how long the key should be valid.
 Key is valid for? (0) 1y
 ...
 gpg> save
-simal@hakan:~$ gpg --send-keys <keyid>
-
+gpg --send-keys <keyid>
 ```

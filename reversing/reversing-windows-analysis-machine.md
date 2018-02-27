@@ -7,6 +7,7 @@
 - Resource Hacker: http://www.angusj.com/resourcehacker/
 
 ## Packers
+### UPX
 Download from https://upx.github.io/. To unpack a binary:
 ```
 upx.exe -o output_file -d packed_file

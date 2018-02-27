@@ -5,3 +5,9 @@
 - Dependency Walker: http://www.dependencywalker.com/
 - PEview: http://wjradburn.com/software/
 - Resource Hacker: http://www.angusj.com/resourcehacker/
+
+## Packers
+Download from https://upx.github.io/. To unpack a binary:
+```
+upx.exe -o output_file -d packed_file
+```

@@ -19,6 +19,7 @@ Welcome to the wiki.wiki!!
 # Reversing
 - [gdb](reversing-gdb)
 - [miscellaneous](reversing-miscellaneous)
+- [packers](reversing-packers)
 - [radare2](reversing-radare2)
 - [windows analysis machine](reversing-windows-analysis-machine)
 

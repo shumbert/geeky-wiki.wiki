@@ -6,6 +6,7 @@ Welcome to the wiki.wiki!!
 - [linux](cheatsheets-linux)
 - [mysql](cheatsheets-mysql)
 - [netcat](cheatsheets-netcat)
+- [postgresql](cheatsheets-postgresql)
 - [strace](cheatsheets-strace)
 - [tarsnap](cheatsheets-tarsnap)
 - [vim](cheatsheets-vim)

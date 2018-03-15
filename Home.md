@@ -4,6 +4,7 @@ Welcome to the wiki.wiki!!
 - [gpg](cheatsheets-gpg)
 - [i3](cheatsheets-i3)
 - [linux](cheatsheets-linux)
+- [mongodb](cheatsheets-mongodb)
 - [mysql](cheatsheets-mysql)
 - [netcat](cheatsheets-netcat)
 - [postgresql](cheatsheets-postgresql)

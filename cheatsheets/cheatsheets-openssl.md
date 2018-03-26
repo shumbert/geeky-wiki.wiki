@@ -1,5 +1,5 @@
 # OpenSSL
 ## Create a self-signed certificate
 ```
-openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 3650 -subj '/CN=my.domain'
+openssl req -x509 -nodes -newkey rsa:4096 -keyout key.pem -out cert.pem -days 3650 -subj '/CN=my.domain'
 ```

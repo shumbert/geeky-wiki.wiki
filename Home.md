@@ -34,3 +34,4 @@ Welcome to the wiki.wiki!!
 - [git](software-git)
 - [printing](software-printing)
 - [software raid](software-software_raid)
+- [vnc](software-vnc)

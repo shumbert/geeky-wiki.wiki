@@ -1,4 +1,4 @@
-# Create a bootabl macOS ISO
+# Create a bootable macOS ISO
 Download macOS High Sierra:
 - open App Store, search for High Sierra and click Download
 - the installer will launch, just close it with Command+Q

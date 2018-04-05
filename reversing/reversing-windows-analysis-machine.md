@@ -8,3 +8,4 @@
 - http://wjradburn.com/software/
 - http://www.angusj.com/resourcehacker/
 - http://www.ollydbg.de/download.htm
+- https://sourceforge.net/projects/regshot/

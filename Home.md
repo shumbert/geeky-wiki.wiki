@@ -21,6 +21,7 @@ Welcome to the wiki.wiki!!
 
 # Operating Systems
 - [macos](operatingsystems-macos)
+- [ubuntu](operatingsystems-ubuntu)
 
 # Reversing
 - [gdb](reversing-gdb)

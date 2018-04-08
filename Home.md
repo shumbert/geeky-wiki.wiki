@@ -1,6 +1,11 @@
 Welcome to the wiki.wiki!!
 
-# Cheatsheets
+# Fnu
+## Photography
+- [exposure](photography-exposure)
+
+# Geek
+## Cheatsheets
 - [gpg](cheatsheets-gpg)
 - [i3](cheatsheets-i3)
 - [linux](cheatsheets-linux)
@@ -15,22 +20,22 @@ Welcome to the wiki.wiki!!
 - [wordpress](cheatsheets-wordpress)
 - [zfs](cheatsheets-zfs)
 
-# Devops
+## Devops
 - [docker](devops-docker)
 - [vagrant](devops-vagrant)
 
-# Operating Systems
+## Operating Systems
 - [macos](operatingsystems-macos)
 - [ubuntu](operatingsystems-ubuntu)
 
-# Reversing
+## Reversing
 - [gdb](reversing-gdb)
 - [miscellaneous](reversing-miscellaneous)
 - [packers](reversing-packers)
 - [radare2](reversing-radare2)
 - [windows analysis machine](reversing-windows-analysis-machine)
 
-# Software
+## Software
 - [apache](software-apache)
 - [cryptsetup](software-cryptsetup)
 - [hashcat](software-hashcat)

@@ -22,3 +22,8 @@ lsblk -d -o name,rota
 ```
 find /path/to/directory/ -printf '%T+ %p\n' | sort -r | head
 ```
+
+## Display ownership and permissions on a path
+```
+namei -om /path/to/file
+```

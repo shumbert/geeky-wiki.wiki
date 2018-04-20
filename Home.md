@@ -6,6 +6,7 @@ Welcome to the wiki.wiki!!
 
 # Geek
 ## Cheatsheets
+- [certbot](cheatsheets-certbot)
 - [gpg](cheatsheets-gpg)
 - [i3](cheatsheets-i3)
 - [linux](cheatsheets-linux)
@@ -41,6 +42,9 @@ Welcome to the wiki.wiki!!
 - [hashcat](software-hashcat)
 - [irc](software-irc)
 - [git](software-git)
+- [nginx](software-nginx)
+- [openssl](software-openssl)
 - [printing](software-printing)
 - [software raid](software-software_raid)
 - [vnc](software-vnc)
+- [wordpress](software-wordpress)

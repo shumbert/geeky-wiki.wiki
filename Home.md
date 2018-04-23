@@ -26,6 +26,7 @@ Welcome to the wiki.wiki!!
 - [vagrant](devops-vagrant)
 
 ## Operating Systems
+- [chromeos](operatingsystems-chromeos)
 - [macos](operatingsystems-macos)
 - [ubuntu](operatingsystems-ubuntu)
 

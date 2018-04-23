@@ -23,6 +23,7 @@ certbot certificates
 ## Renew certificates
 ```
 certbot renew
+certbot renew --post-hook "systemctl reload nginx"
 ```
 
 ## Force renewal

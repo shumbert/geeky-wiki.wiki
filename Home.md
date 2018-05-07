@@ -13,6 +13,7 @@ Welcome to the wiki.wiki!!
 - [mongodb](cheatsheets-mongodb)
 - [mysql](cheatsheets-mysql)
 - [netcat](cheatsheets-netcat)
+- [nmap](cheatsheets-nmap)
 - [openssl](cheatsheets-openssl)
 - [postgresql](cheatsheets-postgresql)
 - [strace](cheatsheets-strace)

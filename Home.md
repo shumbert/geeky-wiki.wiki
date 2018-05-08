@@ -28,6 +28,7 @@ Welcome to the wiki.wiki!!
 
 ## Operating Systems
 - [chromeos](operatingsystems-chromeos)
+- [debian](operatingsystems-debian)
 - [macos](operatingsystems-macos)
 - [ubuntu](operatingsystems-ubuntu)
 

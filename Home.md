@@ -33,6 +33,7 @@ Welcome to the wiki.wiki!!
 - [ubuntu](operatingsystems-ubuntu)
 
 ## Reversing
+- [formats](reversing-formats)
 - [gdb](reversing-gdb)
 - [miscellaneous](reversing-miscellaneous)
 - [packers](reversing-packers)

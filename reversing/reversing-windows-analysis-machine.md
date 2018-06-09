@@ -10,3 +10,6 @@
 - http://www.ollydbg.de/download.htm
 - https://sourceforge.net/projects/regshot/
 - https://www.fireeye.com/services/freeware/apatedns.html
+  - on Windows XP you have to install .Net framework separately
+  - no luck with .Net 4 but working ok with .Net 3.5
+  - download links at https://www.microsoft.com/net/download/all

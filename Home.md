@@ -26,6 +26,10 @@ Welcome to the wiki.wiki!!
 - [docker](devops-docker)
 - [vagrant](devops-vagrant)
 
+## Malware
+- [pdf](malware-pdf)
+- [windows analysis machine](malware-windows-analysis-machine)
+
 ## Operating Systems
 - [chromeos](operatingsystems-chromeos)
 - [debian](operatingsystems-debian)
@@ -38,7 +42,6 @@ Welcome to the wiki.wiki!!
 - [miscellaneous](reversing-miscellaneous)
 - [packers](reversing-packers)
 - [radare2](reversing-radare2)
-- [windows analysis machine](reversing-windows-analysis-machine)
 
 ## Software
 - [apache](software-apache)

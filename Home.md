@@ -35,6 +35,7 @@ Welcome to the wiki.wiki!!
 - [debian](operatingsystems-debian)
 - [macos](operatingsystems-macos)
 - [ubuntu](operatingsystems-ubuntu)
+- [windows](operatingsystems-windows)
 
 ## Reversing
 - [formats](reversing-formats)

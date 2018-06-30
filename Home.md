@@ -26,6 +26,9 @@ Welcome to the wiki.wiki!!
 - [docker](devops-docker)
 - [vagrant](devops-vagrant)
 
+## Hacking
+- [links](hacking-links)
+
 ## Malware
 - [pdf](malware-pdf)
 - [windows analysis machine](malware-windows-analysis-machine)
@@ -38,6 +41,7 @@ Welcome to the wiki.wiki!!
 - [windows](operatingsystems-windows)
 
 ## Reversing
+- [challenges-tutorials](reversing-challenges-tutorials)
 - [formats](reversing-formats)
 - [gdb](reversing-gdb)
 - [miscellaneous](reversing-miscellaneous)

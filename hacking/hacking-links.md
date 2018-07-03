@@ -1,3 +1,3 @@
 # Links
 - https://www.hacker101.com/
-- http://opensecuritytraining.info/
+- https://github.com/1337list/ephemera-miscellany/blob/master/hackertalkytalk.md

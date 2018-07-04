@@ -29,6 +29,9 @@ Welcome to the wiki.wiki!!
 ## Hacking
 - [links](hacking-links)
 
+## Hardware
+- [links](hardware-links)
+
 ## Malware
 - [pdf](malware-pdf)
 - [windows analysis machine](malware-windows-analysis-machine)

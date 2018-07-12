@@ -5,7 +5,7 @@
 | Mod+(Left/Down/Up/Right) | switch to window on the left, bottom, top, right |
 | Mod+(j/k/l/;) | switch to window on the left, bottom, top, right |
 | Mod+Shift+(Left/Down/Up/Right) | move window to the left, bottom, top, right |
-| Mod+Shift+(h/j/k/l) | move window to the left, bottom, top, right |
+| Mod+Shift+(j/k/l/;) | move window to the left, bottom, top, right |
 | Mod+number | move to workspace number |
 | Mod+Shift+number | move window to workspace number |
 | Mod+r | resize mode |

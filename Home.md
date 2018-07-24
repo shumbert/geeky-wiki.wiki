@@ -62,6 +62,7 @@ Welcome to the wiki.wiki!!
 - [git](software-git)
 - [nginx](software-nginx)
 - [openssl](software-openssl)
+- [openvpn](software-openvpn)
 - [printing](software-printing)
 - [software raid](software-software_raid)
 - [vnc](software-vnc)

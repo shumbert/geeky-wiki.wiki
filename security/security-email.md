@@ -29,7 +29,7 @@ To query an SPF record:
 host -t TXT gmail.com
 ```
 
-**Note:** In itself SPF does not prevent email spoofing. It only protects the envelope from address, spammers can still spoof the email From header. For instance someone can register the domain bad.com and add a valid SPF record, then send emails using:
+**Note:** In itself SPF does not prevent email spoofing. It only protects the envelope from address, spammers can still spoof the email From header. Let's say some spammer wants to spoof bob@nice.com they can register the domain bad.com and add a valid SPF record. Then they send emails using:
 - spammer@bad.com in the envelope from
 - bob@nice.com in the email From header
 

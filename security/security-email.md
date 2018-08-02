@@ -41,7 +41,7 @@ Emails will pass the SPF check based on the bad.com domain, however the recipien
 DKIM (Domain Keys Identified Mail, http://dkim.org) is another anti-spoofing mechanism relying on digital signatures. Administrators for a given domain:
 - create a key pair (typically RSA)
 - upload the private key to their MTAs
-- add the public key in a TXT record for their domain
+- add the public key in a TXT record
 
 **Note:** whereas SPF applies to the envelope, DKIM applies to the email proper.
 

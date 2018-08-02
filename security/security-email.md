@@ -1,0 +1,110 @@
+# SPF, DKIM and DMARC
+## Email primer
+An email message is composed of:
+- the envelope
+  - defined in RFC5321
+  - MAIL FROM
+  - RCPT TO
+- the email proper
+  - defined in RFC5322
+  - headers added by the source, including From and To
+  - headers added by relaying MTAs
+  - email body
+  - email attachments
+
+Envelope from and to are used to route message to its destination, or route bounce messages in case of failure.  Email headers from and to are used by the Mail User Agent to show the email origin/destination. There are no requirements for the envelope from/to to match the email headers from/to.
+
+Envelope from address can be referred to as MAIL FROM, rfc5321 from. Email header from can be referred to as rfc5322 from.
+
+Envelope from and to addresses do not appear when viewing the email source, but sometimes relaying MTAs include the envelope from in a Return-Path header.
+
+## SPF
+SPF (Sender Policy Framework, http://www.openspf.org/) allow receiving MXs to verify that incoming emails from a domain come from an IP address authorized by that domain's administrator:
+- MX extracts the domain from the envelope from address
+- MX queries the SPF record for that domain
+- MX verifies the connecting IP address is authorized by the SPF record
+
+To query an SPF record:
+```
+host -t TXT gmail.com
+```
+
+**Note:** in itself SPF falls short of preventing email spoofing. It only protects the envelope from address, spammers can still spoof the email From header. For instance someone can register the domain bad.com and add a valid SPF record, then send emails using:
+- spammer@bad.com in the envelope from
+- bob@nice.com in the email From header
+
+Email will pass the SPF check based on the bad.com domain, however the recipient will see bob@nice.com as the email source.
+
+**Note:** In addition to checking the envelope from address, SPF can verify the hostname in the initial HELO message. DMARC only uses the envelope from address validation.
+
+## DKIM
+DKIM (Domain Keys Identified Mail, http://dkim.org) is another anti-spoofing mechanism relying on digital signatures. Administrators for a given domain:
+- create a key pair (typically RSA)
+- upload the private key to their MTAs
+- add the public key in a TXT record for their domain
+
+**Note:** whereas SPF applies to the envelope, DKIM applies to the email itself.
+
+When emails are sent out:
+- the domain MTAs add a DKIM-signature header which contains a signature covering the email body and some headers
+- the list of signed headers depends on the sender, but it must include the From header
+- MTAs in the recipient domain fetch the public key from the TXT record and verify the signature
+
+The DKIM-Signature header consists of a list of tag-value pairs. Most importantly:
+- a: signing algorithm
+- d: domain
+- s: selector
+- h: list of signed headers
+- b: signature 
+
+To query a DKIM record:
+```
+host -t TXT selector._domainkey.domain
+host -t TXT 20161025._domainkey.gmail.com
+```
+
+**Note:** in itself DKIM does not prevent email spoofing. The DKIM-Signature domain does not have to match the From header domain. Spammers can send emails with a valid DKIM signature for bad.com but bob@nice.com in the email From header. It will pass the DKIM check however the recipient will see bob@nice.com as the email source.
+
+## DMARC
+DMARC (https://dmarc.org/, https://dmarcian.com/) builds on top of SPF and DKIM. It allows a domain administrator to publish a policy on which anti-spoofing mechanisms are in place and how receivers should deal with failures. It also specifies a reporting mechanism so that a sender domain gets insights on how recipient domains handled their traffic.
+
+### DMARC check
+DMARC main objective is to protect the email From header address. It relies on the SPF and DKIM checks, but also verifies the domains authenticated by SPF and DKIM match the From header address domain (referred to as alignment in DMARC specifications):
+- SPF check must pass, and envelope from address domain must match the email from address domain
+- DKIM check must pass, and the DKIM-Signature domain attribute must match the email from address domain
+
+DMARC check will pass if at least one of the conditions above is true. If it fails, the recipient must apply the action in the DMARC policy.
+
+### DMARC policy
+The DMARC policy indicates what recipients should do in case when emails fail the DMARC check:
+- none: do nothing (DMARC monitoring mode)
+- quarantine: typically put the email in the junk folder
+- reject: reject the email
+
+The polciy can also indicate whether the alignment check should be strict (domain names must exactly match) or relaxed (top-level "organizational" domain names must match). Finally the policy may contain email addresses where recipient domains should send aggregated or failure reports.
+
+To query a DMARC record:
+```
+host -t TXT _dmarc.gmail.com
+```
+
+#### DMARC reports
+Aggregated reports are sent typically once per day, with the report in XML format. Emails are grouped by source IP and authentication results, passing just the count of each group.
+
+Failure reports are generated in real-time and consists of redacted copies of individual emails that failed the DMARC check.
+
+There are various tools for analyzing DMARC reports, but most of them are hosted in the cloud and require that a specific email address to be added to the DMARC policy.
+
+To build a self-hosted DMARC analyzer you can use the following:
+- https://github.com/techsneeze/dmarcts-report-parser
+- https://github.com/techsneeze/dmarcts-report-viewer
+
+To analyze individual DMARC reports:
+https://us.dmarcian.com/xml-to-human-converter/
+
+## Email forwarding and anti-spoofing mechanisms
+Email forwarding may have an impact with SPF/DKIM/DMARC.
+
+For instance a domain may preserve the original envelope from address when forwarding emails. This will cause the SPF check to fail, which should be ok as long as the DKIM check passes.
+
+The forwarding domain may also add its own DKIM-Signature header, resulting in a email with two DKIM signatures. This is ok as DMARC will check both signatures.

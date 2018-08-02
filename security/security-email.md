@@ -12,7 +12,7 @@ An email message is composed of:
   - email body
   - email attachments
 
-Envelope from and to addresses are used to route message to its destination, or route bounce messages in case of failure.  Email From and To headers are used by the Mail User Agent to show the email origin and destination. It is not required for the envelope from and to to match the email From and To headers.
+Envelope from and to addresses are used to route message to its destination, or route bounce messages in case of failure.  Email From and To headers are used by the Mail User Agent to show the email origin and destination. It is not required that the envelope from and to match the email From and To headers.
 
 Envelope from address can be referred to as MAIL FROM or rfc5321 from.  Email From header can be referred to as the rfc5322 from.
 

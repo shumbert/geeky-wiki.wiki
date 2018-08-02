@@ -19,8 +19,8 @@ Envelope from address can be referred to as MAIL FROM or RFC5321 from.  Email Fr
 Envelope from and to addresses do not appear when viewing the email source, but sometimes relaying MTAs include the envelope from in a Return-Path header.
 
 ## SPF
-SPF (Sender Policy Framework, http://www.openspf.org/) allow receiving MTAs to verify incoming emails from a given domain are sent via an IP address authorized by that domain's administrator:
-- MTA extracts the domain from the envelope from address
+SPF (Sender Policy Framework, http://www.openspf.org/) allow email recipients to verify inbound emails are being sent from IPs authorized by the sender domain.
+- recipient domain MTA extracts the domain from the envelope from address
 - MTA queries the SPF record for that domain
 - MTA verifies the connecting IP address is authorized by the SPF record
 

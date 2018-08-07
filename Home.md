@@ -7,6 +7,7 @@ Welcome to the wiki.wiki!!
 # Geek
 ## Cheatsheets
 - [certbot](cheatsheets-certbot)
+- [dns](cheatsheets-dns)
 - [gpg](cheatsheets-gpg)
 - [i3](cheatsheets-i3)
 - [linux](cheatsheets-linux)
@@ -62,6 +63,7 @@ Welcome to the wiki.wiki!!
 - [irc](software-irc)
 - [git](software-git)
 - [nginx](software-nginx)
+- [openssh](software-openssh)
 - [openssl](software-openssl)
 - [openvpn](software-openvpn)
 - [printing](software-printing)

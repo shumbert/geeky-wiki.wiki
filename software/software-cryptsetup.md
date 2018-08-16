@@ -1,5 +1,4 @@
-# Cryptsetup
-## Create encrypted flash drive
+# Create encrypted flash drive
 ```
 # sudo fdisk /dev/sdb
 Command (m for help): n
@@ -34,8 +33,8 @@ Syncing disks.
 # sudo mkfs.ext4 /dev/mapper/LUKS0001 -L ENCRYPTED
 # sudo cryptsetup luksClose LUKS0001
 ```
-## Mount encrypted LVM logical volume
-### Identify the encrypted device
+# Manually mount encrypted LVM logical volume
+## Identify the encrypted device
 ```
 $ sudo lsblk -f /dev/sdb
 NAME   FSTYPE      LABEL UUID                                 MOUNTPOINT
@@ -47,20 +46,20 @@ $ sudo file -s /dev/sdb5
 /dev/sdb5: LUKS encrypted file, ver 1 [aes, xts-plain64, sha1] UUID: 92e4fc6c-eac0-434e-9d4c-316449a0f122
 ```
 
-### Open LUKS device
+## Open LUKS device
 ```
 $ sudo cryptsetup luksOpen /dev/sdb5 encrypted_device
 Enter passphrase for /dev/sdb5: ****************
 ```
 
-### Identify volume group
+## Identify volume group
 ```
 $ sudo vgdisplay --short
   "alice-vg" <465.52 GiB [<465.52 GiB used / 0    free]
   "bob-vg" <1.82 TiB [<1.82 TiB used / 0    free]
 ```
 
-### List logical volumes
+## List logical volumes
 ```
 $ sudo lvs -o lv_name,lv_size -S vg_name=bob-vg
   LV     LSize  
@@ -68,20 +67,36 @@ $ sudo lvs -o lv_name,lv_size -S vg_name=bob-vg
   swap_1 <15.73g
 ```
 
-### Activate logical volumes
+## Activate logical volumes
 ```
 $ sudo lvchange -ay bob-vg/root
 ```
 
-### Mount the filesystem
+## Mount the filesystem
 ```
 $ sudo mount /dev/bob-vg/root /mnt
 ```
 
-### Unmount and deactivate
+## Unmount and deactivate
 ```
 $ sudo umount /dev/bob-vg/root
 $ sudo lvs -S "lv_active=active && vg_name=bob-vg"
 $ sudo lvchange -an bob-vg/root
 $ sudo cryptsetup luksClose encrypted_device
+```
+
+# Change the encryption passphrase
+There are actually 8 passphrase slots with LUKS encryption. To check which slots are being used:
+```
+cryptsetup luksDump /dev/<encrypted device>
+```
+
+Add a new passphrase:
+```
+cryptsetup  luksAddKey /dev/<encrypted device>
+```
+
+Remove a passphrase:
+```
+cryptsetup  luksRemoveKey /dev/<encrypted device>
 ```

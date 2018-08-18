@@ -42,6 +42,7 @@ Welcome to the wiki.wiki!!
 - [chromeos](operatingsystems-chromeos)
 - [debian](operatingsystems-debian)
 - [macos](operatingsystems-macos)
+- [openbsd](operatingsystems-openbsd)
 - [ubuntu](operatingsystems-ubuntu)
 - [windows](operatingsystems-windows)
 

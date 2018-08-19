@@ -1,11 +1,6 @@
-Welcome to the wiki.wiki!!
+Welcome to the Geek wiki!!
 
-# Fnu
-## Photography
-- [exposure](photography-exposure)
-
-# Geek
-## Cheatsheets
+# Cheatsheets
 - [certbot](cheatsheets-certbot)
 - [dns](cheatsheets-dns)
 - [gpg](cheatsheets-gpg)
@@ -23,21 +18,21 @@ Welcome to the wiki.wiki!!
 - [wordpress](cheatsheets-wordpress)
 - [zfs](cheatsheets-zfs)
 
-## Devops
+# Devops
 - [docker](devops-docker)
 - [vagrant](devops-vagrant)
 
-## Hacking
+# Hacking
 - [links](hacking-links)
 
-## Hardware
+# Hardware
 - [links](hardware-links)
 
-## Malware
+# Malware
 - [pdf](malware-pdf)
 - [windows analysis machine](malware-windows-analysis-machine)
 
-## Operating Systems
+# Operating Systems
 - [android](operatingsystems-android)
 - [chromeos](operatingsystems-chromeos)
 - [debian](operatingsystems-debian)
@@ -46,7 +41,7 @@ Welcome to the wiki.wiki!!
 - [ubuntu](operatingsystems-ubuntu)
 - [windows](operatingsystems-windows)
 
-## Reversing
+# Reversing
 - [challenges-tutorials](reversing-challenges-tutorials)
 - [formats](reversing-formats)
 - [gdb](reversing-gdb)
@@ -54,11 +49,11 @@ Welcome to the wiki.wiki!!
 - [packers](reversing-packers)
 - [radare2](reversing-radare2)
 
-## Security
+# Security
 - [email](security-email)
 - [links](security-links)
 
-## Software
+# Software
 - [apache](software-apache)
 - [cryptsetup](software-cryptsetup)
 - [hashcat](software-hashcat)

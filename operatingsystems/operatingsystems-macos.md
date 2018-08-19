@@ -61,3 +61,7 @@ Shut down VM, exit VirtualBox then enter the following command:
 ```
 VBoxManage setextradata "HighSierra" VBoxInternal2/EfiGraphicsResolution 1440x900
 ```
+
+# macOS Security
+- https://www.youtube.com/watch?v=nyey11vf2Jo
+- http://newosxbook.com/index.php

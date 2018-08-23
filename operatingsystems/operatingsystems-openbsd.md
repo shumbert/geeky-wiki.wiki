@@ -5,6 +5,6 @@
 
 # Non-free firmwares
 Use fw_update to download and install firmware packages for various drivers:
-````
+```
 fw_update -a
 ```

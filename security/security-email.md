@@ -1,4 +1,4 @@
-# SPF, DKIM and DMARC
+# SPF, DKIM and DMARC (and ARC)
 ## Email primer
 An email message is composed of:
 - the envelope
@@ -103,8 +103,22 @@ To analyze individual DMARC reports:
 https://us.dmarcian.com/xml-to-human-converter/
 
 ## Email forwarding and anti-spoofing mechanisms
-Email forwarding may have an impact with SPF/DKIM/DMARC.
+SPF/DKIM/DMARC may impact email forwarding. There are two cases of email forwarding:
+- manual (or client-side) forwarding:
+  - You receive an email in your inbox and forward it from your email client.
+  - This essentially creates a new email which contains the original message (body and some headers).
+  - SPF/DKIM/DMARC do not impact those.
+- automated (or server-side) forwarding:
+  - The email is forwarded by an MTA. This can happen when you set up forwarding rules on your email account, with mailing lists, ... 
+  - This will break the SPF check in most (all) cases: either the MTA does not rewrite the MAIL FROM and it doesn't match the SPF record anymore. Or it rewrites it, the SPF check passes but is not aligned with the header from.
+  - DKIM check is more resistant to forwarding and should still pass, unless the MTA rewrites some headers or the body. This can occur if the forwarding MTA rewrites MIME boundaries, an antivirus or antispam modifies the message, ...
 
-For instance a domain may preserve the original envelope from address when forwarding emails. This will cause the SPF check to fail, which should be ok as long as the DKIM check passes.
+To remedy the situation, email providers are starting to implement [ARC](http://arc-spec.org/). It allows intermediate MTAs to record email authentication results across hops. Instead of discarding the message based on DMARC, a recipient domain can evaluate the ARC chain.
 
-The forwarding domain may also add its own DKIM-Signature header, resulting in a email with two DKIM signatures. This is ok as DMARC will check both signatures.
+The forwarding domain may add its own DKIM-Signature header, resulting in a email with two DKIM signatures. This is ok as DMARC will check both signatures.
+
+**Note:** as forwarding emails from DMARC-protected domains is a known issue, some recipient domains may override the DMARC policy if they think the email is legitimate (and forwarded).
+
+A couple of links:
+https://www.dmarcanalyzer.com/forwarding-within-dmarc/
+https://help.returnpath.com/hc/en-us/articles/223242468-How-does-email-forwarding-affect-authentication-results-

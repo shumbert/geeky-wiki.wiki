@@ -27,6 +27,7 @@ Welcome to the Geek wiki!!
 
 # Hardware
 - [links](hardware-links)
+- [microcode](hardware-microcode)
 
 # Malware
 - [pdf](malware-pdf)

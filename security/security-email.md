@@ -120,5 +120,5 @@ The forwarding domain may add its own DKIM-Signature header, resulting in a emai
 **Note:** as forwarding emails from DMARC-protected domains is a known issue, some recipient domains may override the DMARC policy if they think the email is legitimate (and forwarded).
 
 A couple of links:
-https://www.dmarcanalyzer.com/forwarding-within-dmarc/
-https://help.returnpath.com/hc/en-us/articles/223242468-How-does-email-forwarding-affect-authentication-results-
+- https://www.dmarcanalyzer.com/forwarding-within-dmarc/
+- https://help.returnpath.com/hc/en-us/articles/223242468-How-does-email-forwarding-affect-authentication-results-

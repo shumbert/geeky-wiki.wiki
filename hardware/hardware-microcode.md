@@ -1,5 +1,5 @@
-# Kernel CPU microcode on Debian-based systems
-On debian-based systems, the kernel can update the CPU microcode. The microcode update is kept in volatile memory, thus the BIOS/UEFI or kernel updates the microcode during every boot.
+# Kernel CPU microcode update on Debian-based systems
+On debian-based systems, the kernel can update the CPU microcode. The microcode update is kept in volatile memory, thus the kernel updates the microcode during every boot.
 
 Enable contrib and non-free in /etc/apt/sources.list:
 ```

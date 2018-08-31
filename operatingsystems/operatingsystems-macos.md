@@ -62,6 +62,26 @@ Shut down VM, exit VirtualBox then enter the following command:
 VBoxManage setextradata "HighSierra" VBoxInternal2/EfiGraphicsResolution 1440x900
 ```
 
+## Shared folders
+No Virtualbox additions for macOS, to share a folder you have to do it the other way around.
+
+### Enable File sharing in the guest
+- Go to System Preferences > Sharing
+- Enable File Sharing
+- Go to Options
+- Under Windows File Sharing check the box for your user account
+- **your password will be stored in less secure manner**: not sure how secure it is for permanent setups
+
+### Set up port forwarding to the guest
+- this following assumes you have a NAT network adapter on your VM
+- in Virtualbox VM settings, go to Network
+- in the network adapter tab expand Advanced and click on Port forwarding
+- add a TCP port forwarding from 127.0.0.1:<host_port> to port 445
+
+### Connect to the shared folder from the host
+- in your file manager connect to smb://127.0.0.1:<host_port>
+- open the guest os user Public folder
+
 # macOS Security
 - https://www.youtube.com/watch?v=nyey11vf2Jo
 - http://newosxbook.com/index.php

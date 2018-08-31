@@ -14,7 +14,7 @@ mv /tmp/HighSierra.iso.cdr ~/Desktop/HighSierra.iso
 ```
 
 # Run macOS High Sierra in VirtualBox
-** Note: ** instructions from https://www.howtogeek.com/289594/how-to-install-macos-sierra-in-virtualbox-on-windows-10/
+**Note:** instructions from https://www.howtogeek.com/289594/how-to-install-macos-sierra-in-virtualbox-on-windows-10/
 
 ## Create the VM
 Create the VM using the following settings:

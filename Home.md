@@ -67,5 +67,6 @@ Welcome to the Geek wiki!!
 - [openvpn](software-openvpn)
 - [printing](software-printing)
 - [software raid](software-software_raid)
+- [systemd](software-systemd)
 - [vnc](software-vnc)
 - [wordpress](software-wordpress)

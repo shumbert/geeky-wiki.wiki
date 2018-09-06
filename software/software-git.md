@@ -1,5 +1,7 @@
 # Git
 ## Remove sensitive data from git repos
+**Note:** this will remove sensitive data from the master repo, however users local repositories may still have it. Best way to address the issue is to change your passwords/keys/whateveritis/...
+
 Some links:
 - [gitleaks](https://github.com/zricethezav/gitleaks)
 - [Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/)
@@ -13,4 +15,9 @@ java -jar bfg.jar --replace-text secret.txt repo.git
 cd repo.git # check history with git log and git diff
 git reflog expire --expire=now --all && git gc --prune=now --aggressive
 git push # you may have to unprotect the branch first
+```
+
+After rewriting the history users need to update their local repository:
+```
+git checkout -B branch origin/branch
 ```

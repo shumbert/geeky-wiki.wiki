@@ -1,5 +1,14 @@
 # Git
-## Useful commmands
+## Untrack file
+To stop tracking files which were previously checked in git apply the following commands:
+```
+vim .gitignore # add the file to .gitignore
+git rm --cached /path/to/file
+git commit -m 'some meaningful message'
+git push
+```
+
+## Un-stage files
 ```
 git reset HEAD -- path/to/file # unstage file
 git reset HEAD -- .  # recursively unstage all files

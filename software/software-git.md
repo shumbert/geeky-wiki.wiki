@@ -1,4 +1,10 @@
 # Git
+## Useful commmands
+```
+git reset HEAD -- path/to/file # unstage file
+git reset HEAD -- .  # recursively unstage all files
+```
+
 ## Remove sensitive data from git repos
 **Note:** this will remove sensitive data from the master repo, however users local repositories may still have it. Best way to address the issue is to change your passwords/keys/whateveritis/...
 

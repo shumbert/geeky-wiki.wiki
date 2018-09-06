@@ -1,5 +1,16 @@
 # Git
 ## Remove sensitive data from git repos
-- https://github.com/zricethezav/gitleaks
-- https://help.github.com/articles/removing-sensitive-data-from-a-repository/
-- https://rtyley.github.io/bfg-repo-cleaner/
+Some links:
+- [gitleaks](https://github.com/zricethezav/gitleaks)
+- [Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/)
+- [BFG](https://rtyley.github.io/bfg-repo-cleaner/)
+
+Here is a quick how-to for BFG (you need to download the BFG jar and install java first):
+```
+git clone --mirror url/to/your/repo.git
+echo '__my_password__' >> secret.txt
+java -jar bfg.jar --replace-text secret.txt repo.git
+cd repo.git # check history with git log and git diff
+git reflog expire --expire=now --all && git gc --prune=now --aggressive
+git push # you may have to unprotect the branch first
+```

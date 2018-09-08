@@ -1,2 +1,3 @@
 # Links
+- [A Computational Introduction to Number Theory and Algebra](http://www.shoup.net/ntb/)
 - [An Intensive Introduction to Cryptography](https://intensecrypto.org/public/)

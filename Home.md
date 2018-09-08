@@ -18,6 +18,9 @@ Welcome to the Geek wiki!!
 - [wordpress](cheatsheets-wordpress)
 - [zfs](cheatsheets-zfs)
 
+# Crypto
+- [links](crypto-links)
+
 # Devops
 - [docker](devops-docker)
 - [vagrant](devops-vagrant)

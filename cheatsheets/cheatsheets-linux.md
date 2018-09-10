@@ -27,3 +27,15 @@ find /path/to/directory/ -printf '%T+ %p\n' | sort -r | head
 ```
 namei -om /path/to/file
 ```
+
+## List partition tables
+```
+gdisk /dev/sdb
+GPT fdisk (gdisk) version 1.0.3
+
+Partition table scan:
+  MBR: MBR only
+  BSD: not present
+  APM: not present
+  GPT: not present
+```

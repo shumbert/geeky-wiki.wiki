@@ -49,6 +49,9 @@ docker run --volume $SSH_AUTH_SOCK:/ssh-agent --env SSH_AUTH_SOCK=/ssh-agent tes
 
 docker build -t test/ansibler .
 docker run -it -v ~/.ssh/:/home/ansibler/.ssh/:ro -v $SSH_AUTH_SOCK:/ssh-agent test/ansibler
+
+# Copy file from container to host
+docker cp <containerId>:/file/path/within/container /host/path/target
 ```
 
 ## Stub dockerfile for a Ansible container

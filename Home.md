@@ -69,6 +69,7 @@ Welcome to the Geek wiki!!
 - [openssl](software-openssl)
 - [openvpn](software-openvpn)
 - [printing](software-printing)
+- [skype](software-skype)
 - [software raid](software-software_raid)
 - [systemd](software-systemd)
 - [virtualbox](software-virtualbox)

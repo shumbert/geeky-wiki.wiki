@@ -62,6 +62,7 @@ Welcome to the Geek wiki!!
 - [apache](software-apache)
 - [cryptsetup](software-cryptsetup)
 - [hashcat](software-hashcat)
+- [iperf3](software-iperf3)
 - [irc](software-irc)
 - [git](software-git)
 - [nginx](software-nginx)

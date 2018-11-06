@@ -2,6 +2,7 @@
 - https://portroach.openbsd.org/
 - https://slides.cobug.org/view/OpenBSD%20From%20Source#/9
 - [An OpenBSD Workstation](http://eradman.com/posts/openbsd-workstation.html)
+- [OpenBSD on a laptop](https://www.c0ffee.net/blog/openbsd-on-a-laptop/)
 
 # Non-free firmwares
 Use fw_update to download and install firmware packages for various drivers:

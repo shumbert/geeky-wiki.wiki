@@ -73,6 +73,7 @@ Welcome to the Geek wiki!!
 - [skype](software-skype)
 - [software raid](software-software_raid)
 - [systemd](software-systemd)
+- [tee](software-tee)
 - [virtualbox](software-virtualbox)
 - [vnc](software-vnc)
 - [wordpress](software-wordpress)

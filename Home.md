@@ -41,6 +41,7 @@ Welcome to the Geek wiki!!
 - [chromeos](operatingsystems-chromeos)
 - [debian](operatingsystems-debian)
 - [freedos](operatingsystems-freedos)
+- [linux](operatingsystems-linux)
 - [macos](operatingsystems-macos)
 - [openbsd](operatingsystems-openbsd)
 - [ubuntu](operatingsystems-ubuntu)

@@ -62,6 +62,7 @@ Welcome to the Geek wiki!!
 # Software
 - [apache](software-apache)
 - [cryptsetup](software-cryptsetup)
+- [exiftool](software-exiftool)
 - [hashcat](software-hashcat)
 - [iperf3](software-iperf3)
 - [irc](software-irc)

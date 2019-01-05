@@ -78,4 +78,5 @@ Welcome to the Geek wiki!!
 - [tee](software-tee)
 - [virtualbox](software-virtualbox)
 - [vnc](software-vnc)
+- [wireguard](software-wireguard)
 - [wordpress](software-wordpress)

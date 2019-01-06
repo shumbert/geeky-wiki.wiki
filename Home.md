@@ -36,6 +36,9 @@ Welcome to the Geek wiki!!
 - [pdf](malware-pdf)
 - [windows analysis machine](malware-windows-analysis-machine)
 
+# Online Resources
+- [awesome lists](onlineresources-awesome-lists)
+
 # Operating Systems
 - [android](operatingsystems-android)
 - [chromeos](operatingsystems-chromeos)

@@ -38,7 +38,7 @@ Welcome to the Geek wiki!!
 
 # Online Resources
 - [awesome lists](onlineresources-awesome-lists)
-- [operating systtems](onlineresources-operating-systems)
+- [operating systems](onlineresources-operating-systems)
 
 # Operating Systems
 - [android](operatingsystems-android)

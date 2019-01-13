@@ -38,6 +38,7 @@ Welcome to the Geek wiki!!
 
 # Online Resources
 - [awesome lists](onlineresources-awesome-lists)
+- [osint](onlineresources-osint)
 - [operating systems](onlineresources-operating-systems)
 
 # Operating Systems

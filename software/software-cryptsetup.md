@@ -90,6 +90,7 @@ There are actually 8 passphrase slots with LUKS encryption. To check which slots
 ```
 cryptsetup luksDump /dev/<encrypted device>
 ```
+**Note:** in case you have a typical FDE setup (LVM+LUKS) the encrypted device will be the physical partition. Typically /dev/sda1 is boot, /dev/sda2 is a primary partition which contains secondary partition /dev/sda5, and /dev/sda5 is the actual encrypted device.
 
 Add a new passphrase:
 ```

@@ -103,3 +103,9 @@ Key is valid for? (0) 1y
 gpg> save
 gpg --send-keys <keyid>
 ```
+
+## Symmetric encryption
+```
+gpg --symmetric --cipher-algo AES256 file.txt # encrypt
+gpg -d file.txt.gpg # decrypt
+```

@@ -18,6 +18,7 @@ git reset HEAD -- .  # recursively unstage all files
 **Note:** this will remove sensitive data from the master repo, however users local repositories may still have it. Best way to address the issue is to change your passwords/keys/whateveritis/...
 
 Some links:
+- [gitrob](https://github.com/michenriksen/gitrob/)
 - [gitleaks](https://github.com/zricethezav/gitleaks)
 - [Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/)
 - [BFG](https://rtyley.github.io/bfg-repo-cleaner/)

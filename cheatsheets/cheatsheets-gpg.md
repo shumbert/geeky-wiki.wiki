@@ -109,3 +109,8 @@ gpg --send-keys <keyid>
 gpg --symmetric --cipher-algo AES256 file.txt # encrypt
 gpg -d file.txt.gpg # decrypt
 ```
+
+## Force agent to forget passwords
+```
+gpgconf --reload gpg-agent
+```

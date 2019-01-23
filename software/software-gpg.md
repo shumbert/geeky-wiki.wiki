@@ -1,4 +1,8 @@
-# GPG
+# Links
+- [GPGSync](https://github.com/firstlookmedia/gpgsync)
+- [Keylist RFC: Distributing OpenPGP Keys with Signed Keylist Subscriptions](https://tech.firstlook.media/keylist-rfc-explainer)
+
+# Cheatsheet
 ## Create a key pair
 ```
 gpg --full-gen-key

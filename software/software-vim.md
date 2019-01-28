@@ -1,4 +1,7 @@
-# Vim Cheatsheet
+# Links
+- [You Should Be Using Tags In Vim](https://vimways.org/2018/you-should-be-using-tags-in-vim/)
+
+# Cheatsheet
 ## Some notes
 ### File buffers
 - Buffers status flags

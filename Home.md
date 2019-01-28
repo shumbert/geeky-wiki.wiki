@@ -13,7 +13,6 @@ Welcome to the Geek wiki!!
 - [postgresql](cheatsheets-postgresql)
 - [strace](cheatsheets-strace)
 - [tarsnap](cheatsheets-tarsnap)
-- [vim](cheatsheets-vim)
 - [wordpress](cheatsheets-wordpress)
 - [zfs](cheatsheets-zfs)
 
@@ -83,6 +82,7 @@ Welcome to the Geek wiki!!
 - [software raid](software-software_raid)
 - [systemd](software-systemd)
 - [tee](software-tee)
+- [vim](software-vim)
 - [virtualbox](software-virtualbox)
 - [vnc](software-vnc)
 - [wireguard](software-wireguard)

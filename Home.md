@@ -16,9 +16,6 @@ Welcome to the Geek wiki!!
 - [wordpress](cheatsheets-wordpress)
 - [zfs](cheatsheets-zfs)
 
-# Crypto
-- [links](crypto-links)
-
 # Devops
 - [docker](devops-docker)
 - [vagrant](devops-vagrant)
@@ -36,6 +33,7 @@ Welcome to the Geek wiki!!
 
 # Online Resources
 - [awesome lists](onlineresources-awesome-lists)
+- [crypto](onlineresources-crypto)
 - [email](onlineresources-email)
 - [osint](onlineresources-osint)
 - [operating systems](onlineresources-operating-systems)

@@ -21,6 +21,7 @@ Welcome to the Geek wiki!!
 - [vagrant](devops-vagrant)
 
 # Hacking
+- [google hacking](hacking-google-hacking)
 - [links](hacking-links)
 
 # Hardware

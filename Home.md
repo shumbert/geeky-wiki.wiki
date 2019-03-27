@@ -62,6 +62,7 @@ Welcome to the Geek wiki!!
 # Security
 - [email](security-email)
 - [links](security-links)
+- [privacy](security-privacy)
 
 # Software
 - [apache](software-apache)

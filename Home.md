@@ -86,4 +86,5 @@ Welcome to the Geek wiki!!
 - [virtualbox](software-virtualbox)
 - [vnc](software-vnc)
 - [wireguard](software-wireguard)
+- [wireshark](software-wireshark)
 - [wordpress](software-wordpress)

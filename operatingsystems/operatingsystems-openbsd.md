@@ -4,6 +4,7 @@
 - [An OpenBSD Workstation](http://eradman.com/posts/openbsd-workstation.html)
 - [OpenBSD on a laptop](https://www.c0ffee.net/blog/openbsd-on-a-laptop/)
 - [Why OpenBSD rocks - The facts](https://why-openbsd.rocks/fact/)
+- [Writing Exploit-Resistant Code With OpenBSD](https://lteo.net/blog/2019/04/27/carolinacon-15-writing-exploit-resistant-code-with-openbsd/)
 
 # Non-free firmwares
 Use fw_update to download and install firmware packages for various drivers:

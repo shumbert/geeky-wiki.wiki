@@ -16,6 +16,9 @@ Welcome to the Geek wiki!!
 - [wordpress](cheatsheets-wordpress)
 - [zfs](cheatsheets-zfs)
 
+# Dev
+- [links](dev-links)
+
 # Devops
 - [docker](devops-docker)
 - [vagrant](devops-vagrant)
@@ -50,9 +53,6 @@ Welcome to the Geek wiki!!
 - [openbsd](operatingsystems-openbsd)
 - [ubuntu](operatingsystems-ubuntu)
 - [windows](operatingsystems-windows)
-
-# Programming
-- [links](programming-links)
 
 # Reversing
 - [challenges-tutorials](reversing-challenges-tutorials)

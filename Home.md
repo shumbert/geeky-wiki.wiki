@@ -77,6 +77,7 @@ Welcome to the Geek wiki!!
 - [irc](software-irc)
 - [git](software-git)
 - [nginx](software-nginx)
+- [oathtool](software-oathtool)
 - [openssh](software-openssh)
 - [openssl](software-openssl)
 - [openvpn](software-openvpn)

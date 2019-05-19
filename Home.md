@@ -42,6 +42,7 @@ Welcome to the Geek wiki!!
 - [osint](onlineresources-osint)
 - [operating systems](onlineresources-operating-systems)
 - [security](onlineresources-security)
+- [self improvement](onlineresources-self-improvement)
 
 # Operating Systems
 - [android](operatingsystems-android)

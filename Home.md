@@ -72,6 +72,7 @@ Welcome to the Geek wiki!!
 - [apache](software-apache)
 - [cryptsetup](software-cryptsetup)
 - [exiftool](software-exiftool)
+- [firefox](software-firefox)
 - [gpg](software-gpg)
 - [hashcat](software-hashcat)
 - [iperf3](software-iperf3)

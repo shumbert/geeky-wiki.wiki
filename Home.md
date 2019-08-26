@@ -35,14 +35,14 @@ Welcome to the Geek wiki!!
 - [pdf](malware-pdf)
 - [windows analysis machine](malware-windows-analysis-machine)
 
-# Online Resources
-- [awesome lists](onlineresources-awesome-lists)
-- [crypto](onlineresources-crypto)
-- [email](onlineresources-email)
-- [osint](onlineresources-osint)
-- [operating systems](onlineresources-operating-systems)
-- [security](onlineresources-security)
-- [self improvement](onlineresources-self-improvement)
+# Links
+- [awesome lists](links-awesome-lists)
+- [crypto](links-crypto)
+- [email](links-email)
+- [osint](links-osint)
+- [operating systems](links-operating-systems)
+- [security](links-security)
+- [self improvement](links-self-improvement)
 
 # Operating Systems
 - [android](operatingsystems-android)

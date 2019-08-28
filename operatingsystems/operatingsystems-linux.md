@@ -15,3 +15,7 @@ Finally format the partition:
 ```
 sudo mkfs.vfat -n 'FLASH' /dev/sdb1
 ```
+
+# BPF
+## Links
+- [Kernel analysis with bpftrace](https://lwn.net/Articles/793749/)

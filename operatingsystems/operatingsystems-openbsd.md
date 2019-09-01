@@ -5,6 +5,7 @@
 - [OpenBSD on a laptop](https://www.c0ffee.net/blog/openbsd-on-a-laptop/)
 - [Why OpenBSD rocks - The facts](https://why-openbsd.rocks/fact/)
 - [Writing Exploit-Resistant Code With OpenBSD](https://lteo.net/blog/2019/04/27/carolinacon-15-writing-exploit-resistant-code-with-openbsd/)
+- [OpenBSD on the Lenovo ThinkPad X1 Carbon (7th Gen)](https://jcs.org/2019/08/14/x1c7)
 
 # Non-free firmwares
 Use fw_update to download and install firmware packages for various drivers:

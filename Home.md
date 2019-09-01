@@ -43,6 +43,7 @@ Welcome to the Geek wiki!!
 - [operating systems](links-operating-systems)
 - [security](links-security)
 - [self improvement](links-self-improvement)
+- [software](links-software)
 
 # Operating Systems
 - [android](operatingsystems-android)

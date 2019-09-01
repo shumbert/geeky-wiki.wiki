@@ -6,6 +6,7 @@
 - [Why OpenBSD rocks - The facts](https://why-openbsd.rocks/fact/)
 - [Writing Exploit-Resistant Code With OpenBSD](https://lteo.net/blog/2019/04/27/carolinacon-15-writing-exploit-resistant-code-with-openbsd/)
 - [OpenBSD on the Lenovo ThinkPad X1 Carbon (7th Gen)](https://jcs.org/2019/08/14/x1c7)
+- [Package management in OpenBSD](https://unixsheikh.com/articles/package-management-in-openbsd.html)
 
 # Non-free firmwares
 Use fw_update to download and install firmware packages for various drivers:

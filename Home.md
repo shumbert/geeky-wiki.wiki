@@ -31,10 +31,6 @@ Welcome to the Geek wiki!!
 - [links](hardware-links)
 - [microcode](hardware-microcode)
 
-# Malware
-- [pdf](malware-pdf)
-- [windows analysis machine](malware-windows-analysis-machine)
-
 # Links
 - [awesome lists](links-awesome-lists)
 - [crypto](links-crypto)
@@ -45,6 +41,10 @@ Welcome to the Geek wiki!!
 - [self improvement](links-self-improvement)
 - [software](links-software)
 - [windows](links-windows)
+
+# Malware
+- [pdf](malware-pdf)
+- [windows analysis machine](malware-windows-analysis-machine)
 
 # Operating Systems
 - [android](operatingsystems-android)

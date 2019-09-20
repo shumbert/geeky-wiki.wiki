@@ -39,11 +39,12 @@ Welcome to the Geek wiki!!
 - [awesome lists](links-awesome-lists)
 - [crypto](links-crypto)
 - [email](links-email)
+- [hardware](links-hardware)
 - [osint](links-osint)
-- [operating systems](links-operating-systems)
 - [security](links-security)
 - [self improvement](links-self-improvement)
 - [software](links-software)
+- [windows](links-windows)
 
 # Operating Systems
 - [android](operatingsystems-android)

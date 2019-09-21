@@ -1,17 +1,3 @@
-# Links
-- https://blog.codeship.com/tuning-nginx/
-- https://code.tutsplus.com/tutorials/apache-vs-nginx-pros-cons-for-wordpress--cms-28540
-- https://codex.wordpress.org/Nginx
-- https://github.com/denji/nginx-tuning
-- https://github.com/pothi/wordpress-nginx
-- https://linode.com/docs/web-servers/nginx/nginx-installation-and-basic-setup/
-- https://serverfault.com/questions/787919/optimal-value-for-nginx-worker-connections
-- https://www.digitalocean.com/community/tutorials/how-to-optimize-nginx-configuration
-- https://www.nginx.com/blog/9-tips-for-improving-wordpress-performance-with-nginx/
-- https://www.nginx.com/blog/tuning-nginx/
-- https://www.nginx.com/resources/wiki/start/topics/tutorials/config_pitfalls/?highlight=pitfalls  
-- https://www.redsandmarketing.com/blog/nginx-servers-wordpress-dont-mix/
-
 # Benchmarking
 Use Apache Benchmark for benchmarking (https://httpd.apache.org/docs/2.4/programs/ab.html). On debian install it with:
 ```

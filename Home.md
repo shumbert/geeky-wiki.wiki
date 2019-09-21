@@ -16,29 +16,23 @@ Welcome to the Geek wiki!!
 - [wordpress](cheatsheets-wordpress)
 - [zfs](cheatsheets-zfs)
 
-# Dev
-- [links](dev-links)
-
 # Devops
 - [docker](devops-docker)
 - [vagrant](devops-vagrant)
 
-# Hacking
-- [google hacking](hacking-google-hacking)
-- [links](hacking-links)
-
-# Hardware
-- [links](hardware-links)
-- [microcode](hardware-microcode)
-
 # Links
+- [android](links-android)
 - [awesome lists](links-awesome-lists)
+- [bsd](links-bsd)
 - [crypto](links-crypto)
 - [email](links-email)
 - [hardware](links-hardware)
+- [linux](links-linux)
+- [macos](links-macos)
 - [osint](links-osint)
+- [programming](links-programming)
+- [reversing](links-reversing)
 - [security](links-security)
-- [self improvement](links-self-improvement)
 - [software](links-software)
 - [windows](links-windows)
 
@@ -47,8 +41,6 @@ Welcome to the Geek wiki!!
 - [windows analysis machine](malware-windows-analysis-machine)
 
 # Operating Systems
-- [android](operatingsystems-android)
-- [chromeos](operatingsystems-chromeos)
 - [debian](operatingsystems-debian)
 - [freedos](operatingsystems-freedos)
 - [linux](operatingsystems-linux)
@@ -59,7 +51,6 @@ Welcome to the Geek wiki!!
 
 # Reversing
 - [challenges-tutorials](reversing-challenges-tutorials)
-- [formats](reversing-formats)
 - [gdb](reversing-gdb)
 - [miscellaneous](reversing-miscellaneous)
 - [packers](reversing-packers)
@@ -67,7 +58,6 @@ Welcome to the Geek wiki!!
 
 # Security
 - [email](security-email)
-- [links](security-links)
 - [privacy](security-privacy)
 
 # Software
@@ -75,20 +65,17 @@ Welcome to the Geek wiki!!
 - [cryptsetup](software-cryptsetup)
 - [exiftool](software-exiftool)
 - [firefox](software-firefox)
+- [git](software-git)
 - [gpg](software-gpg)
 - [hashcat](software-hashcat)
 - [iperf3](software-iperf3)
 - [irc](software-irc)
-- [git](software-git)
 - [nginx](software-nginx)
 - [oathtool](software-oathtool)
 - [openssh](software-openssh)
-- [openssl](software-openssl)
 - [openvpn](software-openvpn)
-- [printing](software-printing)
 - [skype](software-skype)
 - [software raid](software-software_raid)
-- [systemd](software-systemd)
 - [tee](software-tee)
 - [vim](software-vim)
 - [virtualbox](software-virtualbox)

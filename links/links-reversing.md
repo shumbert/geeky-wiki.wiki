@@ -1,0 +1,28 @@
+# Crackmes & Challenges links
+- [crackmes.cf](http://crackmes.cf/)
+- [Reverse Engineering challenges](https://challenges.re/)
+- [Malwaretech: Beginner Malware Reversing Challenges](https://www.malwaretech.com/beginner-malware-reversing-challenges)
+
+# Documents analysis links
+- [Analyzing Malicious Documents Cheat Sheet](https://zeltser.com/analyzing-malicious-documents/)
+- [Analyzing Malicious Office Documents](https://www.uperesia.com/analyzing-malicious-office-documents)
+
+# Radare2 links
+- [A journey into Radare2](https://github.com/ITAYC0HEN/A-journey-into-Radare2)
+- [Radare2 book](https://radare.gitbooks.io/radare2book/content/)
+- [Radare2 explorations](https://monosource.gitbooks.io/radare2-explorations/content/)
+- [A journey into Radare 2 – Part 1: Simple crackme](https://www.megabeets.net/a-journey-into-radare-2-part-1/)
+- [Radare Basics](https://moveax.me/radare-basics/)
+
+# Reversing links
+- [Reverse Engineering for Beginners](https://beginners.re/)
+- [Reverse Engineering Reading List](https://github.com/onethawt/reverseengineering-reading-list/blob/master/README.md)
+- [Reverse Engineering resources](https://github.com/wtsxDev/reverse-engineering)
+- [theZoo - A Live Malware Repository](https://github.com/ytisf/theZoo)
+- [Posters, drawings...](https://github.com/corkami/pics)
+
+# Tutorials
+- [Reverse Engineering for Beginners](https://www.begin.re/)
+- [Modern Binary Exploitation](http://security.cs.rpi.edu/courses/binexp-spring2015/)
+- [Introduction to reverse engineering and Assembly](http://kakaroto.homelinux.net/2017/11/introduction-to-reverse-engineering-and-assembly/)
+- [Crackme0x01 Dissected with Radare2](https://moveax.me/crackme0x01/)

@@ -1,2 +1,20 @@
-# Email links
+# Guides
+- [Ars Technica: How to run your own e-mail server with your own domain, part 1](https://arstechnica.com/information-technology/2014/02/how-to-run-your-own-e-mail-server-with-your-own-domain-part-1/)
+- [Ars Technica: Taking e-mail back, part 2: Arming your server with Postfix and Dovecot](https://arstechnica.com/information-technology/2014/03/taking-e-mail-back-part-2-arming-your-server-with-postfix-dovecot/)
+- [Ars Technica: Taking e-mail back, part 3: Fortifying your box against spammers](https://arstechnica.com/information-technology/2014/03/taking-e-mail-back-part-3-fortifying-your-box-against-spammers/)
+- [Ars Technica: Taking e-mail back, part 4: The finale, with webmail & everything after](https://arstechnica.com/information-technology/2014/04/taking-e-mail-back-part-4-the-finale-with-webmail-everything-after/)
+- [OpenSMTPD, spamd, SpamAssassin and Dovecot on OpenBSD – part 1](https://frozen-geek.net/openbsd-email-server-1/)
+- [OpenSMTPD, spamd, SpamAssassin and Dovecot on OpenBSD – part 2](https://frozen-geek.net/openbsd-email-server-2/)
+- [Roundcube Webmail on OpenBSD 5.9](https://frozen-geek.net/roundcube-webmail-on-openbsd-59/)
+- [OpenBSD Mail Server](http://technoquarter.blogspot.com/p/series.html)
+- [The Wonderful World of E-Mail](https://crepererum.net/the-wonderful-world-of-e-mail/)
+
+# Links
 - [OpenBSD Email Service](https://github.com/vedetta-com/caesonia)
+
+# Software
+- [OpenSMTPD Manual Pages](https://www.opensmtpd.org/manual.html)
+- [Dovecot How-To](https://wiki.dovecot.org/HowTo)
+- [Dovecot Mail Server Overview](https://wiki.dovecot.org/MailServerOverview)
+- [Dovecot Basic Configuration](https://wiki.dovecot.org/BasicConfiguration)
+- [Dovecot SSL Configuration](https://wiki.dovecot.org/SSL/DovecotConfiguration)

@@ -1,0 +1,3 @@
+# MacOS links
+- [Guide to securing and improving privacy on macOS](https://github.com/drduh/macOS-Security-and-Privacy-Guide)
+- [Free Mac Security Tools](https://objective-see.com/products.html)

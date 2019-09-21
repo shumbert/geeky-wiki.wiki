@@ -1,19 +1,4 @@
-# Links
-- http://nginxlibrary.com/wordpress-permalinks/
-- https://codex.wordpress.org/Using_Permalinks                                                                     
-- https://www.smashingmagazine.com/2016/05/modern-wordpress-server-stack/
-
 # Permissions
-## Links
-- https://bjornjohansen.no/strict-file-ownership-for-wordpress
-- https://codex.wordpress.org/Changing_File_Permissions
-- https://codex.wordpress.org/Configuring_Automatic_Background_Updates
-- https://codex.wordpress.org/Hardening_WordPress
-- https://codex.wordpress.org/Updating_WordPress
-- https://gist.github.com/Adirael/3383404
-- https://stackoverflow.com/questions/18352682/correct-file-permissions-for-wordpress
-- https://www.wordfence.com/learn/how-to-harden-wordpress-sites/
-
 ## Super laxed permissions
 All files in the webroot are owned by the user running the webserver (www-user), or the php interpreter if using php-fpm:
 ```

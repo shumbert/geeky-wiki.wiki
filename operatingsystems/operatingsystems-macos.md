@@ -81,7 +81,3 @@ No Virtualbox additions for macOS, to share a folder you have to do it the other
 ### Connect to the shared folder from the host
 - in your file manager connect to smb://127.0.0.1:<host_port>
 - open the guest os user Public folder
-
-# macOS Security
-- https://www.youtube.com/watch?v=nyey11vf2Jo
-- http://newosxbook.com/index.php

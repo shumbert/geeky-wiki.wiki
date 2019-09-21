@@ -1,6 +1,3 @@
-# OpenVPN security
-- https://blog.g3rt.nl/openvpn-security-tips.html
-
 # Run openvpn so that it update the DNS settings
 ```
 sudo apt install openresolv

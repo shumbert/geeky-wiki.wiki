@@ -1,2 +1,4 @@
-# Links
+# Linux links
+- [Linux Performance](http://www.brendangregg.com/linuxperf.html)
+- [Kernel analysis with bpftrace](https://lwn.net/Articles/793749/)
 - [Use oathtool Linux command line for 2 step verification (2FA)](https://www.cyberciti.biz/faq/use-oathtool-linux-command-line-for-2-step-verification-2fa/)

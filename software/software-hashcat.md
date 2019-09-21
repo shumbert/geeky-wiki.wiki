@@ -1,6 +1,3 @@
-# Links
-- https://hashcat.net/wiki/doku.php?id=example_hashes
-
 # Create dictionary file
 ```
 wget http://downloads.skullsecurity.org/passwords/john.txt.bz2

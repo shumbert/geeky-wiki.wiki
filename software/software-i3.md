@@ -1,4 +1,52 @@
-# i3
+# Installation
+## Links
+- https://faq.i3wm.org/question/3747/enabling-multimedia-keys/?answer=3759#post-id-3759
+- http://fontawesome.io/cheatsheet/
+- https://github.com/ruudud/i3wm-scripts
+
+## TODO
+Set up [per-workspace layouts](https://github.com/Airblader/i3/blob/gaps-next/contrib/per-workspace-layout.pl)
+
+## Packages
+```
+sudo apt-get install i3 suckless-tools feh arandr lxappearance i3blocks arc-theme wicd rxvt-unicode-256color fonts-hack-ttf fonts-font-awesome moka-icon-theme
+```
+
+## Configuration
+Check out the configuration from the dotfiles repo
+### lxappearance
+- Select SFNS Display 10 as default police
+- in lxappearance select the arc-darker theme
+- select icon theme in lxappearance
+
+### arandr
+- arandr is a graphical interface for xrandr
+- use arandr to make changes to monitor configuration, then save as to generate a shell-script. Copy-paste the xrandr command from the shell-script and put it in the .i3/config file (prefixed with exec always).
+
+### xprop
+- run xprop to get properties of window
+- for instance to get the window class, check the following line:
+```
+WM_CLASS(STRING) = "nautilus", "Nautilus"
+```
+
+Then in .i3/config:
+```
+assign [class="Nautilus"] $workspace3
+```
+
+### i3blocks
+To display used memory instead of free memory, edit /usr/share/i3blocks/memory and replace the following line:
+```
+		printf("%.1fG\n", mem_free/1024/1024)
+```
+
+with:
+```
+		printf("%.1fG\n", (mem_total-mem_free)/1024/1024)
+```
+
+# How-to
 ## Moving around
 | Binding | Command |
 |---------|---------|

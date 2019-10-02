@@ -3,7 +3,6 @@ Welcome to the Geek wiki!!
 # Cheatsheets
 - [certbot](cheatsheets-certbot)
 - [dns](cheatsheets-dns)
-- [i3](cheatsheets-i3)
 - [linux](cheatsheets-linux)
 - [mongodb](cheatsheets-mongodb)
 - [mysql](cheatsheets-mysql)
@@ -68,6 +67,7 @@ Welcome to the Geek wiki!!
 - [git](software-git)
 - [gpg](software-gpg)
 - [hashcat](software-hashcat)
+- [i3](software-i3)
 - [iperf3](software-iperf3)
 - [irc](software-irc)
 - [nginx](software-nginx)

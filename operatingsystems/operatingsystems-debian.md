@@ -31,3 +31,7 @@ zgrep "microcode updated early to" /var/log/kern.log*
 
 ## Disable kernel CPU microcode update
 In GRUB2 add the following kernel command line parameter: dis_ucode_ldr.
+
+# Nftables
+There is a [wiki](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page).
+

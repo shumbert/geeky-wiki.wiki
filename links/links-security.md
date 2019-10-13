@@ -12,6 +12,7 @@
 - [Mozilla Observatory](https://observatory.mozilla.org/)
 - [Guide to using YubiKey for GPG and SSH ](https://github.com/drduh/YubiKey-Guide)
 - [PagerDuty Security Training](https://sudo.pagerduty.com/)
+- [Security Engineering — Third Edition](https://www.cl.cam.ac.uk/~rja14/book.html)
 
 # Opsec links
 - [Travel (Linux) laptop setup](https://paranoidbeavers.ca/travel-laptop-setup.html)

@@ -78,6 +78,7 @@ Welcome to the Geek wiki!!
 - [tee](software-tee)
 - [vim](software-vim)
 - [virtualbox](software-virtualbox)
+- [virtualenvwrapper](software-virtualenvwrapper)
 - [vnc](software-vnc)
 - [wireguard](software-wireguard)
 - [wireshark](software-wireshark)

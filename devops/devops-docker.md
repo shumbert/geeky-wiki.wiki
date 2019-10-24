@@ -9,6 +9,24 @@ sudo apt-get update && sudo apt-get install docker-ce docker-compose
 sudo usermod -aG docker <user>
 ```
 
+## Container constantly crashing on Debian Buster
+If containers constantly crash (with error 139) and you see the following errors in system logs:
+```
+kernel: [  281.151742] docker-entrypoi[5982] vsyscall attempted with vsyscall=none ip:ffffffffff600400 cs:33 sp:7ffee8a01378 ax:ffffffffff600400 si:7ffee8a02e51 di:0
+kernel: [  281.151744] docker-entrypoi[5982]: segfault at ffffffffff600400 ip ffffffffff600400 sp 00007ffee8a01378 error 15
+```
+
+You need to use the "vsyscall=emulate" kernel parameter. Edit /etc/default/grub as such:
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet vsyscall=emulate"
+```
+
+Then do:
+```
+sudo update-grub
+sudo reboot
+```
+
 ## Various commands
 ```
 docker run debian echo "Hello World"

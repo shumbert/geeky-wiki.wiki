@@ -1,3 +1,18 @@
+# Install VirtualBox guest additions
+## Debian
+Do:
+```
+sudo apt update && sudo apt upgrade
+sudo apt install build-essential module-assistant
+sudo m-a prepare
+```
+
+Then insert Guest Additions CD image and do:
+```
+sudo mount /media/cdrom
+sudo sh /media/cdrom/VBoxLinuxAdditions.run
+```
+
 # Manually mount shared folders
 If for some reason your Linux distribution does not auto-mount the shared folder, you can manually mount it using the following command:
 ```

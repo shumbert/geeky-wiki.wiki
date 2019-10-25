@@ -1,3 +1,12 @@
+# Run latest Firefox on Debian
+You can download the latest Firefox tarball directly from Mozilla and install it under /opt/:
+```
+wget -O firefox.tar.bz2 "https://download.mozilla.org/?product=firefox-latest&os=linux64&lang=en-US"
+sudo tar xjf firefoxsetup.tar.bz2 -C /opt/
+```
+
+The auto-update feature doesn't seem to work. Just repeat the instructions above when a new version is released.
+
 # Profiles vs Containers
 Firefox profiles are equivalent to Chrome profiles. There is no built-in UI to switch between profiles though, so it requires more work. To manage profiles open a new tab and go to:
 ```

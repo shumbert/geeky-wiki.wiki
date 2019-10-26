@@ -33,6 +33,7 @@ Welcome to the Geek wiki!!
 - [reversing](links-reversing)
 - [security](links-security)
 - [software](links-software)
+- [sysadmin](links-sysadmin)
 - [windows](links-windows)
 
 # Malware

@@ -1,5 +1,20 @@
 # Links
 - [An overview of Secure Boot in Debian](https://debamax.com/blog/2019/04/19/an-overview-of-secure-boot-in-debian/)
+- [Debian releases](https://www.debian.org/releases/)
+
+# Debian installer
+## Boot parameters
+In the first installer screen, press TAB (BIOS boot) or 'e' then down arrow times then end (UEFI boot). Press Enter (BIOS) or F10 (UEFI) to boot the installer with your options.
+
+## Consoles
+In text-mode installation use Left Alt + Fn to switch between consoles:
+- F1: installer
+- F2: shell
+- F3: shell
+- F4: installer logs
+
+## Partitioning
+If you have booted in EFI mode then within the guided partitioning setup there will be an additional partition, formatted as a FAT32 bootable filesystem, for the EFI boot loader. This partition is known as an EFI System Partition (ESP). There is also an additional menu item in the formatting menu to manually set up a partition as an ESP.
 
 # Missing firmware
 Unofficial non-free images which include firmware packages:

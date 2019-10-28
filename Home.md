@@ -19,6 +19,9 @@ Welcome to the Geek wiki!!
 - [docker](devops-docker)
 - [vagrant](devops-vagrant)
 
+# Hardware
+- [uefi](hardware-uefi)
+
 # Links
 - [android](links-android)
 - [awesome lists](links-awesome-lists)

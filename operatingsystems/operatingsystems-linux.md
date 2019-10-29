@@ -28,7 +28,7 @@ sudo mkfs.vfat -n 'FLASH' /dev/sdb1
 For a standard RAID1 setup with 2 drives it is tempting to replicate with software RAID what you would do with hardware RAID, i.e. have the full operating system on the RAID1 array, and the hardware booting with both or either drives.
 
 But there are two issues I can see:
-- chicken and egg: the array is managed by the operating system, which is itself on the array. Not susre how big of a problem it is, but it might cause some maintenance headaches.
+- chicken and egg: the array is managed by the operating system, which is itself on the array. Not sure how big of a problem it is, but it might cause some maintenance headaches.
 - MBR and EFI partitions are not properly handled:
   - for BIOS booting, it is relatively straight-forward. You have to manually run grub-install on both disks. (but what if GRUB code is updated in the future?)
   - for UEFI booting, it is way more complicated, as explained [here](https://outflux.net/blog/archives/2018/04/19/uefi-booting-and-raid1/)

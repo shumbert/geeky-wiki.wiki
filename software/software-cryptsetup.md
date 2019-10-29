@@ -101,3 +101,42 @@ Remove a passphrase:
 ```
 cryptsetup  luksRemoveKey /dev/<encrypted device>
 ```
+
+# Create an encrypted partition with a key file
+In addition in a passphrase you can use a key file to open an encrypted container. This is convenient for additional encrypted containers, no need to enter multiple passphrases at boot.
+
+**Important:** to avoid losing access if the key file is damaged or lost, always use a passphrase for the first LUKS key slot.
+
+## Create the key file
+```
+sudo mkdir /etc/luks-keys/
+sudo dd if=/dev/urandom of=/etc/luks-keys/mykey bs=512 count=8
+sudo chmod 0600 /etc/luks-keys/mykey
+```
+
+## Create the encrypted container
+```
+# Format the device, you will have to enter a passphrase
+sudo cryptsetup -y -v luksFormat --type luks /dev/sdb1
+
+# Check the container can be opened with the passphrase
+sudo cryptsetup open /dev/sdb1 mycrypt
+sudo cryptsetup close mycrypt
+
+# Add the key file in the second key slot
+sudo cryptsetup -v luksAddKey /dev/sdb1 /etc/luks-keys/mykey
+
+# Check the container can be opened with the key file
+sudo cryptsetup open /dev/sdb1 mycrypt --key-file=/etc/luks-keys/mykey
+
+# Format it and mount it
+mkfs.ext4 /dev/mapper/mycrypt
+mount /dev/mapper/mycrypt /mnt
+
+# Get the container UUID and add it to /etc/crypttab to have it opened at boot
+sudo cryptsetup luksDump /dev/sdb1 | grep "UUID"
+echo 'mycrypt    UUID=__my_fancy_UUID__ /etc/luks-keys/mykey luks' >> /etc/crypttab
+
+# Update /etc/fstab
+/dev/mapper/mycrypt /mnt ext4 defaults 0 2
+```

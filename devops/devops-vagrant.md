@@ -1,5 +1,5 @@
 # Vagrant
-## Create a Vagrant box (Debian Stretch)
+## Create a Vagrant box (Debian)
 ### Create VM
 - Memory 512MB
 - VDI disk 100GB dynamic
@@ -57,4 +57,42 @@ cat /dev/null > /root/.bash_history && history -c && exit
 ### Package the box
 ```
 vagrant package --base stretch64 --output stretch64.box
+```
+
+## Create a Vagrant box (OpenBSD)
+### Create VM
+- Memory 512MB
+- VDI disk 15GB dynamic
+- Set pointing device to PS/2 Mouse
+- Disable audio
+- Disable USB
+
+### OS Installation
+- root password is vagrant
+- vagrant user (password is vagrant)
+- everything else is default
+
+### Configuration (as root)
+Set up doas:
+```
+echo 'permit nopass vagrant' > /etc/doas.conf
+```
+
+Edit /etc/ssh/sshd_config and add the following lines:
+```
+PermitRootLogin no
+PasswordAuthentication no
+UseDNS no
+```
+
+### Set the SSH insecure key (as vagrant)
+```
+ftp https://raw.githubusercontent.com/mitchellh/vagrant/master/keys/vagrant.pub
+mv vagrant.pub ~/.ssh/authorized_keys
+chmod 0600 ~/.ssh/authorized_keys
+```
+
+### Package the box
+```
+vagrant package --base openbsd --output openbsd66.box
 ```

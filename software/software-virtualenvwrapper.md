@@ -18,6 +18,7 @@ workon
 ## Create an environment
 ```
 mkvirtualenv env1
+mkvirtualenv --python=$(which python3) env2
 ```
 
 ## Switch to another environment

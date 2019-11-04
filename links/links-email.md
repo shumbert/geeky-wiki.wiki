@@ -12,6 +12,7 @@
 # Links
 - [OpenBSD Email Service](https://github.com/vedetta-com/caesonia)
 - [You should not run your mail server because mail is hard](https://poolp.org/posts/2019-08-30/you-should-not-run-your-mail-server-because-mail-is-hard/)
+- [Setting up a mail server with OpenSMTPD, Dovecot and Rspamd](https://poolp.org/posts/2019-09-14/setting-up-a-mail-server-with-opensmtpd-dovecot-and-rspamd/)
 
 # Software
 - [OpenSMTPD Manual Pages](https://www.opensmtpd.org/manual.html)

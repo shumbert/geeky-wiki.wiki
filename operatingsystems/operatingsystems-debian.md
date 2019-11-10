@@ -47,6 +47,45 @@ zgrep "microcode updated early to" /var/log/kern.log*
 ## Disable kernel CPU microcode update
 In GRUB2 add the following kernel command line parameter: dis_ucode_ldr.
 
+# ifupdown legacy network configuration
+Here is how to switch from network-manager to ifupdown to manage your network interface. Add the following stanza in /etc/network/interfaces:
+```
+allow-hotplug enp0s3
+iface enp0s3 inet static
+  address 192.168.11.100
+  netmask 255.255.255.0
+  gateway 192.168.11.1
+  dns-domain example.com
+  dns-nameservers 192.168.11.1
+```
+
+Then install the resolvconf package (required for automatically managing /etc/resolv.conf). Finally reboot.
+
+To update your interface settings, update /etc/network/interfaces then do:
+```
+sudo ifdown enp0s3 && sudo ifup enp0s3
+```
+
+**Note:** the allow-hotplug stanza causes ifup to bring up the interface and the iface stanza causes ifup to configure the interface.
+
+**Note:** the systemd unit networking.service is only meant for the loopback interface. Don't restart it to apply changes it will just leave your network interface unconfigured.
+
+**Note:** network-manager will only manage interfaces which are not defined in /etc/network/interfaces.
+
+Some typical ip commands:
+```
+# Show interface
+ip addr
+ip addr show
+
+# Show routes
+ip route
+ip route show
+
+# Show arp neighbours
+ip neigh
+ip neigh show
+```
+
 # Nftables
 There is a [wiki](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page).
-

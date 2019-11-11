@@ -52,8 +52,7 @@ Here is how to switch from network-manager to ifupdown to manage your network in
 ```
 allow-hotplug enp0s3
 iface enp0s3 inet static
-  address 192.168.11.100
-  netmask 255.255.255.0
+  address 192.168.11.100/24
   gateway 192.168.11.1
   dns-domain example.com
   dns-nameservers 192.168.11.1

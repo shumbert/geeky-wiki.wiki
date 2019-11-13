@@ -15,6 +15,9 @@ Welcome to the Geek wiki!!
 - [wordpress](cheatsheets-wordpress)
 - [zfs](cheatsheets-zfs)
 
+# Development
+- [jekyll](development-jekyll)
+
 # Devops
 - [docker](devops-docker)
 - [vagrant](devops-vagrant)

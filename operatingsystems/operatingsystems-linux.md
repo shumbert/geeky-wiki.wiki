@@ -1,3 +1,13 @@
+# Check if disk is SSD or HDD
+
+```
+cat /sys/block/sda/queue/rotational
+```
+
+You should get 1 for hard disks and 0 for a SSD.
+
+**Note:** it may not work if your disk is a logical device emulated by hardware (like a RAID controller).
+
 # Create a vfat flash drive
 First overwrite everything on the flash drive:
 ```

@@ -17,7 +17,11 @@
 - [Travel (Linux) laptop setup](https://paranoidbeavers.ca/travel-laptop-setup.html)
 
 # Web links
-- [Mozilla Observatory](https://observatory.mozilla.org/)
 - [Damn Vulnerable Web Application (DVWA)](http://dvwa.co.uk/)
 - [Practical Web Cache Poisoning](https://portswigger.net/blog/practical-web-cache-poisoning)
 - [HTTP Security Headers - A Complete Guide](https://nullsweep.com/http-security-headers-a-complete-guide/)
+
+# Check your website security
+- [Mozilla Observatory](https://observatory.mozilla.org/)
+- [Security Headers](https://securityheaders.com/)
+- [SSL Server Test](https://www.ssllabs.com/ssltest/)

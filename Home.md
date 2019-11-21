@@ -79,6 +79,7 @@ Welcome to the Geek wiki!!
 - [irc](software-irc)
 - [nginx](software-nginx)
 - [oathtool](software-oathtool)
+- [opensmtpd](software-opensmtpd)
 - [openssh](software-openssh)
 - [openvpn](software-openvpn)
 - [skype](software-skype)

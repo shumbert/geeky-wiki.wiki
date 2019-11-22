@@ -1,4 +1,4 @@
-# Certbot
+# Certbot commands
 ## Obtain and install certificate
 ```
 certbot run
@@ -34,4 +34,20 @@ cerbot renew --force-renewal
 ## Revoke certificate
 ```
 certbot revoke --cert-path /etc/letsencrypt/live/CERTNAME/cert.pem
+```
+
+# Nginx server block for Letsencrypt http challenge
+```
+server {
+    listen 80 default_server;
+
+    location ^~ /.well-known/acme-challenge/ {
+        default_type "text/plain";
+        root         /var/www/letsencrypt;
+    }
+
+    location = /.well-known/acme-challenge/ {
+        return 404;
+    }
+}
 ```

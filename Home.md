@@ -1,7 +1,6 @@
 Welcome to the Geek wiki!!
 
 # Cheatsheets
-- [certbot](cheatsheets-certbot)
 - [dns](cheatsheets-dns)
 - [linux](cheatsheets-linux)
 - [mongodb](cheatsheets-mongodb)
@@ -68,6 +67,7 @@ Welcome to the Geek wiki!!
 
 # Software
 - [apache](software-apache)
+- [certbot](software-certbot)
 - [cryptsetup](software-cryptsetup)
 - [exiftool](software-exiftool)
 - [firefox](software-firefox)

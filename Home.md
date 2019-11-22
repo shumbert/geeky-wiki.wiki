@@ -91,3 +91,4 @@ Welcome to the Geek wiki!!
 - [wireguard](software-wireguard)
 - [wireshark](software-wireshark)
 - [wordpress](software-wordpress)
+- [xrdp](software-xrdp)

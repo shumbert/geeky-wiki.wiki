@@ -83,6 +83,7 @@ Welcome to the Geek wiki!!
 - [openssh](software-openssh)
 - [openvpn](software-openvpn)
 - [skype](software-skype)
+- [systemd](software-systemd)
 - [tee](software-tee)
 - [vim](software-vim)
 - [virtualbox](software-virtualbox)

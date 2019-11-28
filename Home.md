@@ -10,7 +10,6 @@ Welcome to the Geek wiki!!
 - [openssl](cheatsheets-openssl)
 - [postgresql](cheatsheets-postgresql)
 - [strace](cheatsheets-strace)
-- [tarsnap](cheatsheets-tarsnap)
 - [wordpress](cheatsheets-wordpress)
 - [zfs](cheatsheets-zfs)
 
@@ -83,6 +82,7 @@ Welcome to the Geek wiki!!
 - [openssh](software-openssh)
 - [openvpn](software-openvpn)
 - [skype](software-skype)
+- [tarsnap](software-tarsnap)
 - [tee](software-tee)
 - [vim](software-vim)
 - [virtualbox](software-virtualbox)

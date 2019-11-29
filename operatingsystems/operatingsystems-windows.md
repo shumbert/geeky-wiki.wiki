@@ -19,3 +19,13 @@ Shut down the guest then use the following command to compact the virtual drive:
 ```
 VBoxManage modifymedium disk <filename> --compact
 ```
+
+# Windows Subsystem for Linux
+First activate it, open Powershell as administrator and type:
+```
+Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
+```
+
+Then open Microsoft Store and install one of the Linux distributions.
+
+Windows drive is mounted under /mnt/.

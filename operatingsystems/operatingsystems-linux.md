@@ -74,7 +74,7 @@ First if the device is being re-purposed from an existing array, erase any old R
 sudo mdadm --misc --zero-superblock /dev/sda
 ```
 
-You can use whole disks for RAID arrays, but it's preferrable to use partitions. Create a partition with disk and use type 29 (Linux RAID).
+You can use whole disks for RAID arrays, but it's preferrable to use partitions. Create a partition with fdisk and use type 29 (Linux RAID).
 
 Create the array:
 ```

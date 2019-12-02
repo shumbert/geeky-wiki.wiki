@@ -94,3 +94,4 @@ Welcome to the Geek wiki!!
 - [wordpress](software-wordpress)
 - [xfce](software-xfce)
 - [xrdp](software-xrdp)
+- [zsh](software-zsh)

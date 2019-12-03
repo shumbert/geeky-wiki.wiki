@@ -65,6 +65,9 @@ docker run -it -v ~/.ssh/:/home/ansibler/.ssh/:ro -v $SSH_AUTH_SOCK:/ssh-agent t
 
 # Copy file from container to host
 docker cp <containerId>:/file/path/within/container /host/path/target
+
+# Get private IP of container from host
+docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' container_name_or_id
 ```
 
 ## Stub dockerfile for a Ansible container

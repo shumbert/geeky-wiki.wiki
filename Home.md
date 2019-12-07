@@ -29,6 +29,7 @@ Welcome to the Geek wiki!!
 - [bsd](links-bsd)
 - [crypto](links-crypto)
 - [email](links-email)
+- [hacking](links-hacking)
 - [hardware](links-hardware)
 - [linux](links-linux)
 - [macos](links-macos)

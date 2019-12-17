@@ -41,10 +41,6 @@ Welcome to the Geek wiki!!
 - [sysadmin](links-sysadmin)
 - [windows](links-windows)
 
-# Malware
-- [pdf](malware-pdf)
-- [windows analysis machine](malware-windows-analysis-machine)
-
 # Operating Systems
 - [debian](operatingsystems-debian)
 - [freedos](operatingsystems-freedos)
@@ -59,7 +55,9 @@ Welcome to the Geek wiki!!
 - [gdb](reversing-gdb)
 - [miscellaneous](reversing-miscellaneous)
 - [packers](reversing-packers)
+- [pdf](reversing-pdf)
 - [radare2](reversing-radare2)
+- [windows analysis machine](reversing-windows-analysis-machine)
 
 # Security
 - [email](security-email)

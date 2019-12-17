@@ -80,6 +80,7 @@ Welcome to the Geek wiki!!
 - [opensmtpd](software-opensmtpd)
 - [openssh](software-openssh)
 - [openvpn](software-openvpn)
+- [signal](software-signal)
 - [skype](software-skype)
 - [systemd](software-systemd)
 - [tarsnap](software-tarsnap)

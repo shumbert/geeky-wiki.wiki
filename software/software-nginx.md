@@ -1,3 +1,6 @@
+# Configuration generator
+Digital Ocean has an [nginx configuration generator](https://www.digitalocean.com/community/tools/nginx).
+
 # Benchmarking
 Use Apache Benchmark for benchmarking (https://httpd.apache.org/docs/2.4/programs/ab.html). On debian install it with:
 ```

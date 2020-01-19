@@ -88,3 +88,11 @@ ip neigh show
 
 # Nftables
 There is a [wiki](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page).
+
+# APT-fu
+## Hold packages
+```
+sudo apt-mark hold <package>
+sudo apt-mark unhold <package>
+apt-mark showhold
+```

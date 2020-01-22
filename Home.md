@@ -22,6 +22,7 @@ Welcome to the Geek wiki!!
 
 # Hardware
 - [uefi](hardware-uefi)
+- [usb wifi dongles](hardware-usb-wifi-dongles)
 
 # Links
 - [android](links-android)

@@ -7,6 +7,7 @@
 - [Why OpenBSD rocks - The facts](https://why-openbsd.rocks/fact/)
 - [Writing Exploit-Resistant Code With OpenBSD](https://lteo.net/blog/2019/04/27/carolinacon-15-writing-exploit-resistant-code-with-openbsd/)
 - [Package management in OpenBSD](https://unixsheikh.com/articles/package-management-in-openbsd.html)
+- [Is OpenBSD Secure](https://isopenbsdsecu.re/)
 
 # Hardware support
 - [OpenBSD on the Lenovo ThinkPad X1 Carbon (5th Gen)](https://jcs.org/2017/09/01/thinkpad_x1c#openbsd-support)

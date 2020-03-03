@@ -45,7 +45,9 @@ Welcome to the Geek wiki!!
 # Operating Systems
 - [debian](operatingsystems-debian)
 - [freedos](operatingsystems-freedos)
-- [linux](operatingsystems-linux)
+- Linux
+  - [Miscellaneous](operatingsystems-linux-misc)
+  - [Software RAID](operatingsystems-linux-software-raid)
 - [macos](operatingsystems-macos)
 - [openbsd](operatingsystems-openbsd)
 - [ubuntu](operatingsystems-ubuntu)

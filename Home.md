@@ -47,6 +47,7 @@ Welcome to the Geek wiki!!
 - [freedos](operatingsystems-freedos)
 - Linux
   - [Miscellaneous](operatingsystems-linux-misc)
+  - [Performances](operatingsystems-linux-performances)
   - [Software RAID](operatingsystems-linux-software-raid)
 - [macos](operatingsystems-macos)
 - [openbsd](operatingsystems-openbsd)

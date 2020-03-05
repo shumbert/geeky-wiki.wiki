@@ -1,4 +1,4 @@
-# Setup
+# Setup (xfce4)
 The following is for setting up a VPS with xrdp and xfce4. First install packages:
 ```
 sudo tasksel install xfce-desktop
@@ -22,6 +22,48 @@ allowed_users=anybody
 And finally reboot.
 
 **Note:** Xwrapper.config may be overwritten when updating Xorg packages. If configuration is back to default(allowed_users=console), you just see a blank screen after logging in and eventually an error message. Restore the config to fix this.
+
+# Setup (Ubuntu 18.04 LTS)
+Instructions from [here](https://www.hiroom2.com/2018/04/29/ubuntu-1804-xrdp-gnome-en/)
+
+## Install packages
+```
+sudo apt install -y xrdp
+sudo apt install xorgxrdp-hwe-18.04 # This one is optional
+```
+
+## Configure xrdp
+```
+sudo sed -e 's/^new_cursors=true/new_cursors=false/g' -i /etc/xrdp/xrdp.ini
+sudo systemctl restart xrdp
+```
+
+## Configure polkit
+```
+cat <<EOF | \
+  sudo tee /etc/polkit-1/localauthority/50-local.d/xrdp-color-manager.pkla
+[Netowrkmanager]
+Identity=unix-user:*
+Action=org.freedesktop.color-manager.create-device
+ResultAny=no
+ResultInactive=no
+ResultActive=yes
+EOF
+sudo systemctl restart polkit
+```
+
+## Create .xsessionrc
+```
+cat <<EOF | sudo tee /etc/polkit-1/localauthority/50-local.d/xrdp-color-manager.pkla
+[Netowrkmanager]
+Identity=unix-user:*
+Action=org.freedesktop.color-manager.create-device
+ResultAny=no
+ResultInactive=no
+ResultActive=yes
+EOF
+sudo systemctl restart polkit
+```
 
 # Remmina
 To connect to xrdp from remmina, make sure the following option is enabled in the advanced settings:

@@ -54,8 +54,8 @@ sudo systemctl restart polkit
 
 ## Create .xsessionrc
 ```
-$ D=/usr/share/ubuntu:/usr/local/share:/usr/share:/var/lib/snapd/desktop
-$ cat <<EOF > ~/.xsessionrc
+D=/usr/share/ubuntu:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+cat <<EOF > ~/.xsessionrc
 export GNOME_SHELL_SESSION_MODE=ubuntu
 export XDG_CURRENT_DESKTOP=ubuntu:GNOME
 export XDG_DATA_DIRS=${D}

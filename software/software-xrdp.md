@@ -28,8 +28,7 @@ Instructions from [here](https://www.hiroom2.com/2018/04/29/ubuntu-1804-xrdp-gno
 
 ## Install packages
 ```
-sudo apt install -y xrdp
-sudo apt install xorgxrdp-hwe-18.04 # This one is optional
+sudo apt install -y xrdp xorgxrdp-hwe-18.04
 ```
 
 ## Configure xrdp

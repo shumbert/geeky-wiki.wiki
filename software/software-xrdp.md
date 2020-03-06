@@ -54,15 +54,13 @@ sudo systemctl restart polkit
 
 ## Create .xsessionrc
 ```
-cat <<EOF | sudo tee /etc/polkit-1/localauthority/50-local.d/xrdp-color-manager.pkla
-[Netowrkmanager]
-Identity=unix-user:*
-Action=org.freedesktop.color-manager.create-device
-ResultAny=no
-ResultInactive=no
-ResultActive=yes
+$ D=/usr/share/ubuntu:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+$ cat <<EOF > ~/.xsessionrc
+export GNOME_SHELL_SESSION_MODE=ubuntu
+export XDG_CURRENT_DESKTOP=ubuntu:GNOME
+export XDG_DATA_DIRS=${D}
+export XDG_CONFIG_DIRS=/etc/xdg/xdg-ubuntu:/etc/xdg
 EOF
-sudo systemctl restart polkit
 ```
 
 # Remmina

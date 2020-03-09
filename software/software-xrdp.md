@@ -66,6 +66,13 @@ export XDG_CONFIG_DIRS=/etc/xdg/xdg-ubuntu:/etc/xdg
 EOF
 ```
 
+# Thin client drives
+xrdp mounts a drive for Chansrv (using for clipboard redirection among other things). Default path is $HOME/thinclient_drives, you can hide the folder by changing a setting in /etc/rxdp/sesman.ini:
+```
+[Chansrv]
+FuseMountName=.thinclient_drives
+```
+
 # Remmina
 To connect to xrdp from remmina, make sure the following option is enabled in the advanced settings:
 - Glyph Cache

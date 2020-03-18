@@ -89,6 +89,12 @@ ip neigh show
 # Nftables
 There is a [wiki](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page).
 
+# Emojis
+Get those emoji fonts:
+```
+sudo apt install fonts-noto-color-emoji
+```
+
 # APT-fu
 ## Hold packages
 ```

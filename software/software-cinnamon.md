@@ -14,7 +14,8 @@ In Settings > Display:
 - System settings > Effects: disable everything
 
 # Some shortcuts
-| Shortcut | Keys | 
+| Shortcut | Keys |
+|---|---|
 | Show the window selection screen | Ctrl+Alt+Down |
 | Show the workspace selection screen | Ctrl+Alt+Up |
 | Show desktop | Super+D |

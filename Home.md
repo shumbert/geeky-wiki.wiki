@@ -70,6 +70,7 @@ Welcome to the Geek wiki!!
 # Software
 - [apache](software-apache)
 - [certbot](software-certbot)
+- [cinnamon](software-cinnamon)
 - [cryptsetup](software-cryptsetup)
 - [exiftool](software-exiftool)
 - [firefox](software-firefox)

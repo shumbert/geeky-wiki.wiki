@@ -11,7 +11,7 @@ ssh-add ~/.ssh/my-ssh-key
 git config --global user.email "__email_address__"
 git config --global user.name "__name__"
 git config --global core.excludesfile '~/.gitignore'
-echo '.*.sw[po]' >> ~/.config/gitignore
+echo '.*.sw[po]' >> ~/.gitignore
 ```
 
 ## Untrack file

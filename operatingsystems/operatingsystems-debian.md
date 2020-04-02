@@ -1,6 +1,8 @@
 # Links
 - [An overview of Secure Boot in Debian](https://debamax.com/blog/2019/04/19/an-overview-of-secure-boot-in-debian/)
 - [Debian releases](https://www.debian.org/releases/)
+- [Debian Policy Manual](https://www.debian.org/doc/debian-policy/index.html)
+- [Pragmatic Debian Packaging](https://vincent.bernat.ch/en/blog/2019-pragmatic-debian-packaging)
 
 # Debian installer
 ## Boot parameters

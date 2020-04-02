@@ -1,4 +1,19 @@
 # Git
+## Set up git on a new machine
+```
+# start ssh-agent if not running
+eval $(ssh-agent)
+
+# load your ssh key
+ssh-add ~/.ssh/my-ssh-key
+
+# Do some basic git config
+git config --global user.email "__email_address__"
+git config --global user.name "__name__"
+git config --global core.excludesfile '~/.gitignore'
+echo '.*.sw[po]' >> ~/.config/gitignore
+```
+
 ## Untrack file
 To stop tracking files which were previously checked in git apply the following commands:
 ```

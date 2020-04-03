@@ -1,8 +1,6 @@
 # Links
 - [An overview of Secure Boot in Debian](https://debamax.com/blog/2019/04/19/an-overview-of-secure-boot-in-debian/)
 - [Debian releases](https://www.debian.org/releases/)
-- [Debian Policy Manual](https://www.debian.org/doc/debian-policy/index.html)
-- [Pragmatic Debian Packaging](https://vincent.bernat.ch/en/blog/2019-pragmatic-debian-packaging)
 
 # Debian installer
 ## Boot parameters
@@ -103,4 +101,24 @@ sudo apt install fonts-noto-color-emoji
 sudo apt-mark hold <package>
 sudo apt-mark unhold <package>
 apt-mark showhold
+```
+
+# Packaging
+## Links
+- [Debian Policy Manual](https://www.debian.org/doc/debian-policy/index.html)
+- [Pragmatic Debian Packaging](https://vincent.bernat.ch/en/blog/2019-pragmatic-debian-packaging)
+- [How To Package For Debian](https://wiki.debian.org/HowToPackageForDebian)
+- [Intro to Debian Packaging](https://wiki.debian.org/Packaging/Intro?action=show&redirect=IntroDebianPackaging)
+- [Packages maintained by the Debian Go Packaging Team](https://salsa.debian.org/go-team/packages)
+
+## Some useful commands
+```
+# create package
+dpkg-buildpackage -us -uc -b
+
+# check package content
+dpkg -c <package>
+
+# check info (and dependencies)
+dpkg -I ../gitlab-audit_0.0-0_amd64.deb | grep Depends
 ```

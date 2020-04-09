@@ -72,6 +72,7 @@ Welcome to the Geek wiki!!
 - [certbot](software-certbot)
 - [cinnamon](software-cinnamon)
 - [cryptsetup](software-cryptsetup)
+- [draw.io](software-drawio)
 - [exiftool](software-exiftool)
 - [firefox](software-firefox)
 - [git](software-git)

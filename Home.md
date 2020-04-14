@@ -85,6 +85,7 @@ Welcome to the Geek wiki!!
 - [oathtool](software-oathtool)
 - [opensmtpd](software-opensmtpd)
 - [openssh](software-openssh)
+- [openssl](software-openssl)
 - [openvpn](software-openvpn)
 - [signal](software-signal)
 - [skype](software-skype)

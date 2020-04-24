@@ -31,3 +31,4 @@
 - [Modern Binary Exploitation](http://security.cs.rpi.edu/courses/binexp-spring2015/)
 - [Introduction to reverse engineering and Assembly](http://kakaroto.homelinux.net/2017/11/introduction-to-reverse-engineering-and-assembly/)
 - [Crackme0x01 Dissected with Radare2](https://moveax.me/crackme0x01/)
+- [Android App Reverse Engineering 101](https://maddiestone.github.io/AndroidAppRE/)

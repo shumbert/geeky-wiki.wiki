@@ -27,6 +27,18 @@ sudo update-grub
 sudo reboot
 ```
 
+## Cleanup docker resources
+```
+sudo docker system prune --volumes 
+```
+
+This will remove:
+- all stopped containers
+- all networks not used by at least one container
+- all volumes not used by at least one container
+- all dangling images
+- all build cache
+
 ## Various commands
 ```
 docker run debian echo "Hello World"

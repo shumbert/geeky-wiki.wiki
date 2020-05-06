@@ -42,24 +42,28 @@
 | Bottle | Pre-built Keg used instead of building from source | qt-4.8.4.mavericks.bottle.tar.gz |
 | Cask | An extension of Homebrew to install macOS native apps | /Applications/MacDown.app/Contents/SharedSupport /bin/macdown |
 
+### Notes
+- Homebrew installs packages to their own directory and then symlinks their files into /usr/local.
+- Homebrew refuses to work using sudo (or so say the docukmentation).
+- All the default formulae from [homebrew-core](https://github.com/Homebrew/homebrew-core) are bottled.
 
-
-Homebrew installs packages to their own directory and then symlinks their files into /usr/local.
-First update the formulae and Homebrew itself:
+### Useful commands
+```
+# update the formulae and Homebrew itself
 brew update
-You can now find out what is outdated with:
+
+# find outdated formulae
 brew outdated
-Upgrade everything with:
+
+# upgrade everything
 brew upgrade
-Or upgrade a specific formula with:
-brew upgrade <formula>
-br
 
-Homebrew refuses to work using sudo.
+# list installed formulae
+brew list
 
-
-brew list # list installed formulas
-brew cask list # list installed casks
+# list installed casks
+brew cask list
+```
 
 # Create a bootable macOS ISO
 Download macOS High Sierra:

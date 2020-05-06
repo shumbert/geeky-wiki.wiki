@@ -1,3 +1,66 @@
+# Running macoS
+## Some shortcuts
+| Shortcut | Keys | Comment |
+|---|---|---|
+| Mission control | CTRL+up | Used to be called expose, you can create new spaces from there |
+| Exit mission control | CTRL-down | |
+| Switch to space on the left | CTRL-left | |
+| Switch to space on the right | CTRL-right | |
+| Show spotlight search | Win+space | |
+| Move focus to next window | Ctrl+F4 | |
+| Minimize front window to the Dock | Command-M | |
+| Command-Tab | App switcher | |
+| Command-W | Close window | |
+| Command-H | Hide app | |
+| Command-Q | Quit app | |
+
+## Finder shortcuts
+| Shortcut | Keys | Comment |
+|---|---|---|
+| Command-I | Show the Get Info window for a selected file | |
+| Shift-Command-H | Open the Home folder of the current macOS user account | |
+| Option-Command-L | Open the Downloads folder | |
+| Shift+Command+A | applications | |
+| Shift+Command+U | utilities | |
+
+## GUI tricks
+- Option and click on + button: maximize window
+- Option key while dragging: Copy the dragged item. The pointer changes while you drag the item
+- Option-Command while dragging: Make an alias of the dragged item. The pointer changes while you drag the item
+- Option–Left Arrow: Move the insertion point to the beginning of the previous word
+- Option–Right Arrow: Move the insertion point to the end of the next word
+- On your Mac in a Finder window or on the desktop, select one or more items, then press the Space bar. A Quick Look window opens. If you selected multiple items, the first item is shown.
+
+## Brew
+### Terminology
+| Term | Description | Example |
+|---|---|---|
+| Formula | The package definition |/usr/local/Homebrew/Library/Taps/homebrew/homebrew-core/Formula/foo.rb |
+| Keg | The installation prefix of a Formula | /usr/local/Cellar/foo/0.1 |
+| Cellar | All Kegs are installed here | /usr/local/Cellar |
+| Tap | A Git repository of Formulae and/or commands | /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core |
+| Bottle | Pre-built Keg used instead of building from source | qt-4.8.4.mavericks.bottle.tar.gz |
+| Cask | An extension of Homebrew to install macOS native apps | /Applications/MacDown.app/Contents/SharedSupport /bin/macdown |
+
+
+
+Homebrew installs packages to their own directory and then symlinks their files into /usr/local.
+First update the formulae and Homebrew itself:
+brew update
+You can now find out what is outdated with:
+brew outdated
+Upgrade everything with:
+brew upgrade
+Or upgrade a specific formula with:
+brew upgrade <formula>
+br
+
+Homebrew refuses to work using sudo.
+
+
+brew list # list installed formulas
+brew cask list # list installed casks
+
 # Create a bootable macOS ISO
 Download macOS High Sierra:
 - open App Store, search for High Sierra and click Download

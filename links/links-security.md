@@ -11,10 +11,13 @@
 - [PagerDuty Security Training](https://sudo.pagerduty.com/)
 - [Security Engineering — Third Edition](https://www.cl.cam.ac.uk/~rja14/book.html)
 - [That one privacy site](https://thatoneprivacysite.net/)
-- [Getting started with security keys](https://paulstamatiou.com/getting-started-with-security-keys/)
 
 # Opsec links
 - [Travel (Linux) laptop setup](https://paranoidbeavers.ca/travel-laptop-setup.html)
+
+# Security keys links
+- [Getting started with security keys](https://paulstamatiou.com/getting-started-with-security-keys/)
+- [U2F, FIDO2, and Hardware Security Keys](https://jesperjo.com/f/u2f-fido2-and-hardware-security-keys)
 
 # Web links
 - [Damn Vulnerable Web Application (DVWA)](http://dvwa.co.uk/)

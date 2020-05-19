@@ -8,3 +8,6 @@
 
 # Python links
 - [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
+
+# Shell scripts links
+- [Boilerplate for new POSIX shell scripts ](https://gist.github.com/aaronNGi/a9212f36a8e0c2bc0674e259563ad952)

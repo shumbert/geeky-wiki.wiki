@@ -53,6 +53,8 @@
 - [You Should Be Using Tags In Vim](https://vimways.org/2018/you-should-be-using-tags-in-vim/)
 - [History and effective use of Vim](https://begriffs.com/posts/2019-07-19-history-use-vim.html?hn=3)
 
+# Wireguard
+- [Some Unofficial WireGuard Documentation](https://docs.sweeting.me/s/wireguard#)
 # Wordpress
 - [Wordpress permalinks](http://nginxlibrary.com/wordpress-permalinks/)
 - [Using Permalinks](https://wordpress.org/support/article/using-permalinks/)

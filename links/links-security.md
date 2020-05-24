@@ -11,6 +11,7 @@
 - [PagerDuty Security Training](https://sudo.pagerduty.com/)
 - [Security Engineering — Third Edition](https://www.cl.cam.ac.uk/~rja14/book.html)
 - [That one privacy site](https://thatoneprivacysite.net/)
+- [Open-Source Phishing Framework](https://getgophish.com/)
 
 # Opsec links
 - [Travel (Linux) laptop setup](https://paranoidbeavers.ca/travel-laptop-setup.html)

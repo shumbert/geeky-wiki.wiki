@@ -13,12 +13,13 @@
 - [That one privacy site](https://thatoneprivacysite.net/)
 - [Open-Source Phishing Framework](https://getgophish.com/)
 
-# Opsec links
-- [Travel (Linux) laptop setup](https://paranoidbeavers.ca/travel-laptop-setup.html)
-
-# Security keys links
+# MFA links
+- [Ars Technica: Choosing 2FA authenticator apps can be hard. Ars did it so you don’t have to](https://arstechnica.com/information-technology/2020/05/choosing-2fa-authenticator-apps-can-be-hard-ars-did-it-so-you-dont-have-to/)
 - [Getting started with security keys](https://paulstamatiou.com/getting-started-with-security-keys/)
 - [U2F, FIDO2, and Hardware Security Keys](https://jesperjo.com/f/u2f-fido2-and-hardware-security-keys)
+
+# Opsec links
+- [Travel (Linux) laptop setup](https://paranoidbeavers.ca/travel-laptop-setup.html)
 
 # Web links
 - [Damn Vulnerable Web Application (DVWA)](http://dvwa.co.uk/)

@@ -12,6 +12,7 @@
 - [Security Engineering — Third Edition](https://www.cl.cam.ac.uk/~rja14/book.html)
 - [That one privacy site](https://thatoneprivacysite.net/)
 - [Open-Source Phishing Framework](https://getgophish.com/)
+- [Get your certificate chain right](https://medium.com/@superseb/get-your-certificate-chain-right-4b117a9c0fce)
 
 # MFA links
 - [Ars Technica: Choosing 2FA authenticator apps can be hard. Ars did it so you don’t have to](https://arstechnica.com/information-technology/2020/05/choosing-2fa-authenticator-apps-can-be-hard-ars-did-it-so-you-dont-have-to/)

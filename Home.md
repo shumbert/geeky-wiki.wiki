@@ -81,6 +81,7 @@ Welcome to the Geek wiki!!
 - [i3](software-i3)
 - [iperf3](software-iperf3)
 - [irc](software-irc)
+- [lightdm](software-lightdm)
 - [nginx](software-nginx)
 - [oathtool](software-oathtool)
 - [opensmtpd](software-opensmtpd)

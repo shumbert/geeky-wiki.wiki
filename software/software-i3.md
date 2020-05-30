@@ -3,9 +3,6 @@
 - http://fontawesome.io/cheatsheet/
 - https://github.com/ruudud/i3wm-scripts
 
-# TODO
-Set up [per-workspace layouts](https://github.com/Airblader/i3/blob/gaps-next/contrib/per-workspace-layout.pl)
-
 # Installation
 **Note:** the installation notes below were tested on a vanilla debian buster installation.
 
@@ -15,16 +12,24 @@ sudo apt-get install i3 i3blocks \
     lightdm nemo suckless-tools feh arandr \
     network-manager network-manager-gnome \
     fonts-hack-ttf fonts-font-awesome \
-    lxappearance arc-theme moka-icon-theme
+    lxappearance arc-theme moka-icon-theme \
+    rxvt-unicode
 ```
 
 ## Configuration
-Check out the configuration from the dotfiles repo
+Stow the following packages from the [dotfiles](https://github.com/shumbert/dotfiles) repo:
+- fonts
+- i3
+- urxvt
+- xresources
+- xsession
 
 ## lxappearance
-- Select SFNS Display 10 as default police
-- in lxappearance select the arc-darker theme
-- select icon theme in lxappearance
+- in Widget
+  - select theme Arc-Darker
+  - select default font SFNS Display size 10
+- in Icon Theme
+  - select Moka
 
 ## arandr
 - arandr is a graphical interface for xrandr

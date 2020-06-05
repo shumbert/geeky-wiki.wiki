@@ -64,6 +64,7 @@ Welcome to the Geek wiki!!
 - [windows analysis machine](reversing-windows-analysis-machine)
 
 # Security
+- [dns](security-dns)
 - [email](security-email)
 - [privacy](security-privacy)
 

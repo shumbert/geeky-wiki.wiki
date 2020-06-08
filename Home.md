@@ -46,6 +46,7 @@ Welcome to the Geek wiki!!
 - [debian](operatingsystems-debian)
 - [freedos](operatingsystems-freedos)
 - Linux
+  - [Clipboards](operatingsystems-linux-clipboard)
   - [Miscellaneous](operatingsystems-linux-misc)
   - [Performances](operatingsystems-linux-performances)
   - [Software RAID](operatingsystems-linux-software-raid)

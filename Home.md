@@ -2,6 +2,7 @@ Welcome to the Geek wiki!!
 
 # Cheatsheets
 - [dns](cheatsheets-dns)
+- [feeds](cheatsheets-feeds)
 - [linux](cheatsheets-linux)
 - [mongodb](cheatsheets-mongodb)
 - [mysql](cheatsheets-mysql)

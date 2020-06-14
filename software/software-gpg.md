@@ -114,3 +114,15 @@ gpg -d file.txt.gpg # decrypt
 ```
 gpgconf --reload gpg-agent
 ```
+
+## Change ttl of cached keys
+Add the following to $HOME/.gnupg/gpg-agent.conf:
+```
+default-cache-ttl 1800
+max-cache-ttl 1800
+```
+
+Then reload the agent:
+```
+gpgconf --kill gpg-agent
+```

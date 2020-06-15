@@ -45,6 +45,7 @@ Welcome to the Geek wiki!!
 
 # Operating Systems
 - [debian](operatingsystems-debian)
+  - [Login Scripts](operatingsystems-debian-login-scripts)
 - [freedos](operatingsystems-freedos)
 - Linux
   - [Clipboards](operatingsystems-linux-clipboard)

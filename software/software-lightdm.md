@@ -5,3 +5,10 @@ if [ -r $HOME/.profile ]; then
     . $HOME/.profile
 fi
 ```
+
+# Virtualbox resizing display
+If lightdm greeter does not automatically resize after installing virtualgox guest additions, add the following to /etc/lightdm/lightdm.conf:
+```
+[Seat:*]
+greeter-setup-script=VBoxClient --vmsvga-x11
+```

@@ -45,13 +45,13 @@ Welcome to the Geek wiki!!
 
 # Operating Systems
 - [debian](operatingsystems-debian)
-  - [Login Scripts](operatingsystems-debian-login-scripts)
+  - [login scripts](operatingsystems-debian-login-scripts)
 - [freedos](operatingsystems-freedos)
 - Linux
-  - [Clipboards](operatingsystems-linux-clipboard)
-  - [Miscellaneous](operatingsystems-linux-misc)
-  - [Performances](operatingsystems-linux-performances)
-  - [Software RAID](operatingsystems-linux-software-raid)
+  - [clipboards](operatingsystems-linux-clipboard)
+  - [miscellaneous](operatingsystems-linux-misc)
+  - [performances](operatingsystems-linux-performances)
+  - [software raid](operatingsystems-linux-software-raid)
 - [macos](operatingsystems-macos)
 - [openbsd](operatingsystems-openbsd)
 - [ubuntu](operatingsystems-ubuntu)

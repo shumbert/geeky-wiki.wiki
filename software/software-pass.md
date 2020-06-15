@@ -57,7 +57,7 @@ pass git pull
 pass tailedit <password file>
 ```
 
-# set up pass on a new mmachine
+# set up pass on a new machine
 1. import the gpg key
 ```
 gpg --output key.gpg --armor --export-secret-keys <key-id> # on the old machine

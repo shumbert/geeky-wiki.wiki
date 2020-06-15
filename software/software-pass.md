@@ -83,6 +83,7 @@ Configure qtpass:
   - always copy to clipboard
   - autoclear after 60 seconds
   - hide password in content panel
+  - autoclear panel after 60 seconds
   - use git
 - Template
   - use default template (login+url)

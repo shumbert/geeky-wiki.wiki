@@ -19,7 +19,7 @@ When you install a 3rd party module on a secure-boot enabled ubuntu machine:
 
 ## Some Notes
 - ZFS is included in modern Linux kernel, it's technically possible to set up ZFS on root for all major distros (check the OpenZFS documentation).
-- Ubuntu goes a bit further by including ZFS on root support in their installer, check need to check the option in the disk partitioning stage.
+- Ubuntu goes a bit further by including ZFS on root support in their installer, you just need to check the option in the disk partitioning stage.
 - However snapshot management is not fully integrated. There is a tool (zsys) for taking snapshots, for instance whenever you install/update packages new snapshots are automatically taken. But there is no graphical tool for snapshot management. To restore snapshots you have to use the zfs command-line tool.
 - Also by default the installer creates a lot of datasets (see below), that seems overkill especially considering that most systems are now setup with a single partition. That part feels a bit over-engineered.
 

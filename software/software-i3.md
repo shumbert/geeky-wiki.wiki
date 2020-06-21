@@ -13,7 +13,7 @@ sudo apt-get install i3 i3blocks \
     network-manager network-manager-gnome \
     fonts-hack-ttf fonts-font-awesome \
     lxappearance arc-theme moka-icon-theme \
-    rxvt-unicode gedit
+    rxvt-unicode gedit atril
 ```
 
 ## Configuration

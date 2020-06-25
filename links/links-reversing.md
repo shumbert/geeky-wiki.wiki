@@ -24,6 +24,7 @@
 - [Reverse Engineering resources](https://github.com/wtsxDev/reverse-engineering)
 - [theZoo - A Live Malware Repository](https://github.com/ytisf/theZoo)
 - [Posters, drawings...](https://github.com/corkami/pics)
+- [REMnux: A Linux Toolkit for Malware Analysts](https://remnux.org/)
 
 # Tutorials
 - [Reverse Engineering for Beginners](https://www.begin.re/)

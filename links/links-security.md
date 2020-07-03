@@ -1,3 +1,6 @@
+# Courses
+- [The Open University - Introduction to Cyber Security](https://www.futurelearn.com/courses/introduction-to-cyber-security)
+
 # Security links
 - [The evolution of Zero Trust](https://about.gitlab.com/2019/04/01/evolution-of-zero-trust/)
 - [Zero Trust at GitLab: Problems, goals, and coming challenges](https://about.gitlab.com/2019/08/09/zero-trust-at-gitlab-problems-goals-challenges/)

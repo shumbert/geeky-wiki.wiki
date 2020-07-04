@@ -1,3 +1,6 @@
+# Cloud sandboxes
+- [Hatching Triage](https://hatching.io/triage/)
+
 # Crackmes & Challenges links
 - [crackmes.cf](http://crackmes.cf/)
 - [Reverse Engineering challenges](https://challenges.re/)

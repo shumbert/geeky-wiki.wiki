@@ -1,4 +1,6 @@
 # SPF, DKIM and DMARC (and ARC)
+A fancy link: [Demystifiying DMARC](https://seanthegeek.net/459/demystifying-dmarc/).
+
 ## Email primer
 An email message is composed of:
 - the envelope

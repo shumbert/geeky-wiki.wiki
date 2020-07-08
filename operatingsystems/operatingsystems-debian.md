@@ -1,6 +1,9 @@
 # Links
 - [An overview of Secure Boot in Debian](https://debamax.com/blog/2019/04/19/an-overview-of-secure-boot-in-debian/)
 - [Debian releases](https://www.debian.org/releases/)
+- [Debian Sources List Generator](https://debgen.simplylinux.ch/)
+- [Debian bug tracking system](https://www.debian.org/Bugs/)
+- [Debian Package Tracker](https://tracker.debian.org/)
 
 # Debian installer
 ## Boot parameters
@@ -126,8 +129,11 @@ apt-mark showhold
 
 ## Misc APT commands
 ```
+# Lists available package versions with distribution
 apt-show-versions
 
+# Show new changelog entries from Debian package archives
+apt-listchanges
 ```
 
 # Packaging

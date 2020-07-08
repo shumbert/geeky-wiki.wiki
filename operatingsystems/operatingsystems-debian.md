@@ -95,12 +95,39 @@ Get those emoji fonts:
 sudo apt install fonts-noto-color-emoji
 ```
 
+# DPKG-fu
+```
+# List files in package
+dpkg -L base-passwd
+
+# Search file in installed packages
+dpkg -S /bin/date
+
+# Show status of package
+dpkg -s coreutils
+
+# List packages matching b*
+dpkg -l 'b*'
+
+# List contents of deb package
+dpkg -c /var/cache/apt/archives/gnupg_1.4.18-6_amd64.deb
+
+# Show info on deb package
+dpkg -I /var/cache/apt/archives/gnupg_1.4.18-6_amd64.deb
+```
+
 # APT-fu
 ## Hold packages
 ```
 sudo apt-mark hold <package>
 sudo apt-mark unhold <package>
 apt-mark showhold
+```
+
+## Misc APT commands
+```
+apt-show-versions
+
 ```
 
 # Packaging

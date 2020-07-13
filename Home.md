@@ -41,6 +41,7 @@ Welcome to the Geek wiki!!
 - [security](links-security)
 - [software](links-software)
 - [sysadmin](links-sysadmin)
+- [web](links-web)
 - [windows](links-windows)
 
 # Operating Systems

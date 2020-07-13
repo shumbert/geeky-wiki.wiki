@@ -87,3 +87,20 @@ Configure qtpass:
   - use git
 - Template
   - use default template (login+url)
+
+# Issues
+If you get an error "there is no assurance this key belongs to the named user" when creating a new entry, you may have to manually set the trust level for the gpg key:
+```
+gpg --edit-key xxxxxx
+gpg> trust
+? 5
+gpg> save
+```
+
+Then if you get an error "public key of ultimately trusted key 00000000 not found" you may have to manually fix the trust database:
+```
+gpg --export-ownertrust > ownertrust-gpg.txt
+mv ~/.gnupg/trustdb.gpg ~/.gnupg/trustdb.gpg-broken
+vim ownertrust-gpg.txt # Removes the key gpg is complaining about
+gpg --import-ownertrust ownertrust-gpg.txt
+```

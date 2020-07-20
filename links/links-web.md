@@ -1,3 +1,3 @@
 # Links
-- [https://urlscan.io/](URL Scan)
-- [https://privacy.net/analyzer/](Privacy Analyzer)
+- [URL Scan](https://urlscan.io/)
+- [Privacy Analyzer](https://privacy.net/analyzer/)

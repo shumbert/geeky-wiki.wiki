@@ -94,6 +94,7 @@ Welcome to the Geek wiki!!
 - [openssl](software-openssl)
 - [openvpn](software-openvpn)
 - [pass](software-pass)
+- [rspamd](software-rspamd)
 - [signal](software-signal)
 - [skype](software-skype)
 - [systemd](software-systemd)

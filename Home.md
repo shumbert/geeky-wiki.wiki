@@ -10,6 +10,7 @@ Welcome to the Geek wiki!!
 - [nmap](cheatsheets-nmap)
 - [openssl](cheatsheets-openssl)
 - [postgresql](cheatsheets-postgresql)
+- [qr codes](cheatsheets-qrcode)
 - [strace](cheatsheets-strace)
 - [wordpress](cheatsheets-wordpress)
 - [zfs](cheatsheets-zfs)

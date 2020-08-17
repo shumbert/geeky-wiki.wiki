@@ -127,6 +127,12 @@ sudo apt-mark unhold <package>
 apt-mark showhold
 ```
 
+## Versions
+```
+apt-cache policy <package>
+apt-cache madison <package>
+```
+
 ## Misc APT commands
 ```
 # Lists available package versions with distribution

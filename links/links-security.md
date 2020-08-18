@@ -20,6 +20,7 @@
 
 # MFA links
 - [Ars Technica: Choosing 2FA authenticator apps can be hard. Ars did it so you don’t have to](https://arstechnica.com/information-technology/2020/05/choosing-2fa-authenticator-apps-can-be-hard-ars-did-it-so-you-dont-have-to/)
+- [Ars Technica: Apple has finally embraced key-based 2FA. So should you](https://arstechnica.com/information-technology/2020/07/apple-has-finally-embraced-key-based-2fa-so-should-you/)
 - [Getting started with security keys](https://paulstamatiou.com/getting-started-with-security-keys/)
 - [U2F, FIDO2, and Hardware Security Keys](https://jesperjo.com/f/u2f-fido2-and-hardware-security-keys)
 - [Making the Advanced Protection Program and Titan Security Keys easier to use on Apple iOS devices](https://security.googleblog.com/2020/06/making-advanced-protection-program-and.html)

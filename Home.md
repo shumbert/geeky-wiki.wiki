@@ -106,6 +106,7 @@ Welcome to the Geek wiki!!
 - [virtualbox](software-virtualbox)
 - [virtualenvwrapper](software-virtualenvwrapper)
 - [vnc](software-vnc)
+- [vscode](software-vscode)
 - [wireguard](software-wireguard)
 - [wireshark](software-wireshark)
 - [wordpress](software-wordpress)

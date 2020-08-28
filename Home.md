@@ -99,6 +99,7 @@ Welcome to the Geek wiki!!
 - [rspamd](software-rspamd)
 - [signal](software-signal)
 - [skype](software-skype)
+- [spotify](software-spotify)
 - [systemd](software-systemd)
 - [tarsnap](software-tarsnap)
 - [tee](software-tee)
